@@ -2,6 +2,8 @@
 module.exports = {
   content: [
     './src/**/*.njk',
+    './src/**/*.md',
+    './.eleventy.js',
   ],
   theme: {
     extend: {

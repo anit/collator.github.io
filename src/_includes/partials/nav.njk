@@ -27,5 +27,6 @@
         {% endfor %}
       </div>
     </details>
+    <a href="/blog/" class="{% if section == 'blog' %}{{ 'text-parchment' if headerOverlay else 'text-ink' }}{% else %}{{ 'hover:text-parchment' if headerOverlay else 'hover:text-ink' }}{% endif %} transition-colors">Blog</a>
   </nav>
 </header>

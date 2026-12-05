@@ -1,0 +1,32 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# Collator
+
+> Collator is a private family vault app for India, by R41. It keeps a family's assets, documents, nominees, people and the location of every original paper on the user's phone. Nothing is uploaded to a Collator server, so the company cannot open it. It is a one-time purchase on iPhone and Android. The handover after death is the phone itself, or an exported vault file the owner gives to their executor.
+
+## Key facts
+- Data never leaves the phone. Optional backups go only to the user's own iCloud or Google Drive.
+- No Collator account and no Collator server.
+- Records where each original document is kept (locker, drawer, relative), not just a scan.
+- Covers bank accounts, FDs, PPF, mutual funds, shares, insurance, property, vehicles, loans, identity documents, Wills and nominees.
+- One-time purchase. Nothing is locked if you stop paying.
+- Not a Will writer and not legal advice.
+- Apps: [App Store]({{ site.stores.appStore }}), [Google Play]({{ site.stores.googlePlay }})
+
+## Features
+{% for f in features %}- [{{ f.label }}]({{ site.url }}/{{ f.slug }}/): {{ f.description | safe }}
+{% endfor %}
+## Who it's for
+{% for w in site.whoItsFor %}- [{{ w.label }}]({{ site.url }}/who-its-for/{{ w.slug }}/)
+{% endfor %}
+## Comparisons
+{% for c in competitors %}- [Collator vs {{ c.name }}]({{ site.url }}/compare/{{ c.slug }}/) and [{{ c.name }} alternatives in India]({{ site.url }}/compare/{{ c.slug }}-alternatives/)
+{% endfor %}
+## Blog
+{% for p in collections.posts %}- [{{ p.data.title | safe }}]({{ site.url }}{{ p.url }}): {{ p.data.description | safe }}
+{% endfor %}
+## Other
+- [Support]({{ site.url }}/support/)
+- [Privacy]({{ site.url }}/privacy/)

@@ -31,3 +31,20 @@
     text-transform: uppercase;
   }
 }
+
+
+/* ─── Blog post body ──────────────────────────────────────────── */
+/* Markdown has no classes, so posts get the site's type scale here. */
+@layer components {
+  .post-body { @apply text-dim text-[1.0625rem] leading-relaxed; }
+  .post-body > * + * { @apply mt-5; }
+  .post-body h2 { @apply font-bold tracking-tight text-[1.75rem] leading-[1.15] text-ink mt-14; }
+  .post-body h3 { @apply font-semibold text-[1.125rem] text-ink mt-10; }
+  .post-body strong { @apply font-semibold text-ink; }
+  .post-body a { @apply text-marigold-deep underline-offset-4 hover:underline; }
+  .post-body ul { @apply list-disc pl-6 space-y-2; }
+  .post-body ol { @apply list-decimal pl-6 space-y-2; }
+  .post-body li > ul, .post-body li > ol { @apply mt-2; }
+  .post-body blockquote { @apply bg-card border border-hair rounded-[20px] p-6 text-ink; }
+  .post-body > p:first-child em { @apply block bg-card border border-hair rounded-[20px] p-6 not-italic text-muted text-[.9375rem]; }
+}

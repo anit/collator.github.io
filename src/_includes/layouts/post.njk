@@ -1,0 +1,30 @@
+---
+layout: layouts/base.njk
+---
+<article>
+  <section class="bg-night pt-14">
+    <div class="max-w-3xl mx-auto px-6 md:px-8 pt-16 pb-16">
+      <p class="label-overline text-marigold mb-4"><a href="/blog/" class="hover:text-parchment transition-colors">Blog</a> · {{ page.date | readableDate }}</p>
+      <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.25rem] mb-6">{{ title }}</h1>
+      <p class="text-parchment-dim text-[1.0625rem] leading-relaxed max-w-xl">{{ description }}</p>
+    </div>
+  </section>
+
+  <section class="bg-canvas py-16 px-6 md:px-8">
+    <div class="post-body max-w-3xl mx-auto">
+      {{ content | safe }}
+    </div>
+  </section>
+</article>
+
+<section class="bg-tint border-y border-hair py-16 px-6 md:px-8">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="font-bold tracking-tight text-[1.75rem] leading-[1.15] mb-3 text-ink">Your family's list, on your phone.</h2>
+    <p class="text-dim text-[1.0625rem] leading-relaxed mb-8 max-w-xl">Assets, documents, nominees and where every original is kept. Nothing goes to a server. You pay once.</p>
+    {% include "partials/download-buttons.njk" %}
+  </div>
+</section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"description":{{ description | dump | safe }},"datePublished":"{{ page.date.toISOString().slice(0, 10) }}","author":{"@type":"Organization","name":"Collator by R41","url":"{{ site.url }}"},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"}
+</script>

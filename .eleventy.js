@@ -21,6 +21,9 @@ module.exports = function (eleventyConfig) {
     return svg;
   });
 
+  eleventyConfig.addFilter('readableDate', (d) =>
+    new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }));
+
   eleventyConfig.addPassthroughCopy('favicon.ico');
   eleventyConfig.addPassthroughCopy('favicon.svg');
   eleventyConfig.addPassthroughCopy('apple-touch-icon.png');
