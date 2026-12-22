@@ -50,14 +50,16 @@
         "@type": "MobileApplication",
         "@id": "{{ site.url }}/#app",
         "name": "Collator",
-        "alternateName": "Collator – Family Vault",
-        "description": "A private family document vault for Indian families. Documents, assets, policies, nominees and people, organised on your device. Your data never leaves your phone.",
+        "alternateName": ["Collator – Family Vault", "Collator family vault app"],
+        "description": "A private family vault for Indian families in India and abroad. Documents, assets, passwords, nominees, people and where every original is kept, across India and 18 other countries, on your phone. No account, and no Collator server.",
+        "softwareVersion": "3.1",
+        "featureList": ["Documents and IDs", "Assets and net worth in 56 currencies", "Passwords, PINs and recovery phrases behind Face ID", "Nominees, legal heirs and the Will", "Where every original paper is kept", "Renewal reminders", "18 countries beyond India", "Official-source guides"],
         "url": "{{ site.url }}",
         "image": "{{ site.url }}/assets/og-image.png",
         "operatingSystem": "iOS, Android",
         "applicationCategory": "UtilitiesApplication",
         "publisher": { "@id": "{{ site.url }}/#org" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "offers": { "@type": "Offer", "name": "Collator Lifetime (one-time purchase)", "price": "{{ site.price }}", "priceCurrency": "INR" },
         "sameAs": ["{{ site.stores.appStore }}", "{{ site.stores.googlePlay }}"]
       }
     ]

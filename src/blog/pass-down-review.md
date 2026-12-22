@@ -2,6 +2,7 @@
 title: "Pass Down review (2026): an honest look from a competitor"
 description: "What Pass Down does well, what to check before you sign up, and who it suits."
 date: 2026-12-07
+updated: 2026-12-22
 ---
 
 *Disclosure: I build Collator, an app in the same category. Everything below about Pass Down comes from its own website (passdown.co, December 2026). Where it's the better pick, I say so.*
@@ -28,6 +29,7 @@ Collator keeps everything on your phone. There's no account and no Collator serv
 
 The handover is yours: your family picks up your phone, or you export the whole vault into one file and give it to your executor now. No check-ins, no claim, and nothing depends on my company still existing.
 
-Passwords are coming to Collator soon.
 
 Full side-by-side: [collator.app/compare/pass-down/](/compare/pass-down/)
+
+**Updated 22 December 2026:** Collator 3.1 adds passwords, kept on the record they open and behind Face ID on every open, plus papers from 18 countries beyond India and amounts in 56 currencies. See [what's new in 3.1](/blog/collator-3-1/).

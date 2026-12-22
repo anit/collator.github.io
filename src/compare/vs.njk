@@ -97,6 +97,7 @@ eleventyComputed:
 </section>
 
 {% set faqs = c.faq.concat([
+  { q: "Does Collator keep passwords?", a: "Yes, from Collator 3.1. Each password sits on the record it opens, like the net banking login on the bank account. Every open asks for Face ID or your fingerprint, and a recovery key you keep with your Will opens them on a new phone." },
   { q: "Does either app replace a Will?", a: "No. A Will decides who inherits. Collator records where your Will is and everything it mentions. For drafting one, speak to a lawyer." },
   { q: "Which is safer?", a: c.name + " keeps your data on its servers and protects it there. Collator never puts it on a server of ours, so there's nothing of yours for us to leak." }
 ]) %}

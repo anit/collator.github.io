@@ -12,7 +12,7 @@ module.exports = [
     ],
     points: [
       { icon: 'camera', title: 'Snap it', text: 'Photograph the paper. Add the number and expiry once.' },
-      { icon: 'folder-open', title: 'File it', text: '87 kinds, from Aadhaar to sale deed, each in its place.' },
+      { icon: 'folder-open', title: 'File it', text: '167 kinds, from Aadhaar to sale deed, each in its place.' },
       { icon: 'search', title: 'Find it', text: 'Search by name, number or person. Two taps.' },
     ],
     faq: [
@@ -36,6 +36,44 @@ module.exports = [
     faq: [
       { q: 'Does Collator connect to my bank?', a: 'No. You add what you own. Nothing is linked or synced.' },
       { q: 'How do I find old unclaimed money?', a: "RBI's UDGAM portal searches unclaimed bank deposits. Collator stops new ones from happening." },
+    ],
+  },
+  {
+    slug: 'passwords',
+    label: 'Passwords',
+    title: 'Family Password Keeper: Leave Your Logins Where Your Family Will Look | Collator',
+    description: "Net banking login on the bank account, locker PIN on the locker. Every open asks for Face ID. A recovery key for your Will file. Stays on your phone.",
+    headline: "Your Legacy Contact won't get your passwords.",
+    story: "Apple's Legacy Contact can't see passwords or passkeys in iCloud Keychain. (Apple Support, September 2026) Collator keeps each login on the account it opens.",
+    videos: [],
+    points: [
+      { icon: 'key-round', title: 'On the record it opens', text: 'The net banking login sits on the bank account. The PIN sits on the locker. The Wi-Fi password sits on the house.' },
+      { icon: 'scan-face', title: 'Face ID, every time', text: 'Every open asks for Face ID or a fingerprint. Shown values hide after 30 seconds, and copies clear from the clipboard.' },
+      { icon: 'scroll-text', title: 'A key for the Will file', text: 'Write down the recovery key and keep it with your Will. It opens your passwords on a new phone.' },
+    ],
+    faq: [
+      { q: 'I already use Apple Passwords or 1Password. Do I move everything?', a: 'No. Mark the login as kept in Apple Passwords, Google Password Manager, 1Password or Bitwarden, with a hint. Collator records where each login lives without holding the secret.' },
+      { q: 'What can I keep?', a: 'Logins with two-step and backup codes, PINs, Wi-Fi and device passwords, recovery phrases, recovery codes and secure notes.' },
+      { q: 'What if I lose the recovery key?', a: 'Everything else in the vault still restores on a new phone. Without the key, Collator clears the locked passwords and keeps their labels, so you can fill them in again.' },
+    ],
+  },
+  {
+    slug: 'countries',
+    label: 'Countries and currencies',
+    title: 'NRI Family Vault App: Indian and Foreign Papers in One Place, 18 Countries | Collator',
+    description: 'US, UK, UAE, Canada, Singapore, Australia and 12 more. SSN and 401(k), NI and ISA, Emirates ID and gratuity, next to the flat in Pune. Every amount in its own currency.',
+    headline: 'Home is two countries now. So are your papers.',
+    story: 'Turn on a country and its papers appear, with official guides for what to do next. India is always on.',
+    videos: [],
+    points: [
+      { icon: 'globe', title: '18 countries beyond India', text: 'SSN and 401(k), NI number and ISA, Emirates ID and gratuity, CPF, superannuation, FBAR and T1135.' },
+      { icon: 'coins', title: 'Every amount in its own currency', text: '56 currencies. One approximate total in your currency, plus what you hold in each: ₹9.50 Cr + $250K.' },
+      { icon: 'signpost', title: 'The official next step', text: '439 guides across 19 countries, from renewing an Emirates ID to filing an FBAR, each linking to the official page.' },
+    ],
+    faq: [
+      { q: 'Which countries?', a: 'The United States, Canada, the United Kingdom, Ireland, Germany, France, the Netherlands, Italy, Spain, Portugal, the UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Singapore and Australia, plus India.' },
+      { q: 'Does Collator convert my money live?', a: 'No. Every amount stays in its own currency. The family total uses fixed offline rates and is shown as approximate.' },
+      { q: 'Do I need to live abroad to use this?', a: 'No. Turn on a country when anyone in the family has papers or money there. Turning it off hides its types but keeps every record.' },
     ],
   },
   {

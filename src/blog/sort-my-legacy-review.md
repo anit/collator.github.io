@@ -2,6 +2,7 @@
 title: "Sort My Legacy review (2026): an honest look from a competitor"
 description: "What Sort My Legacy does well, what to check before you sign up, and who it suits."
 date: 2026-12-07
+updated: 2026-12-22
 ---
 
 *Disclosure: I build Collator, an app in the same category. Everything below about Sort My Legacy comes from its own website (sortmylegacy.com, December 2026). Where it's the better pick, I say so.*
@@ -32,3 +33,5 @@ The handover is yours: your family picks up your phone, or you export the whole 
 Collator doesn't draft Wills. It records where yours is and what it covers.
 
 Full side-by-side: [collator.app/compare/sort-my-legacy/](/compare/sort-my-legacy/)
+
+**Updated 22 December 2026:** Collator 3.1 adds passwords, kept on the record they open and behind Face ID on every open, plus papers from 18 countries beyond India and amounts in 56 currencies. See [what's new in 3.1](/blog/collator-3-1/).

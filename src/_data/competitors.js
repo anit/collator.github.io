@@ -1,5 +1,5 @@
 // Facts come from each app's own website or store listing; marketing/research/competitors/soult.md has the sources.
-const checked = '6 December 2026';
+const checked = '22 December 2026';
 
 const list = [
   {
@@ -9,21 +9,21 @@ const list = [
     source: 'soultdigital.com and its App Store listing',
     hero: "Soult keeps your family's vault on its servers.",
     cards: {
-      data: "On Soult's servers. Staff can open it during a death claim.",
+      data: "On Soult's servers in Mumbai, for every user wherever they live. Soult says authorised staff can open the documents during a death claim.",
       closes: 'Your family needs Soult running to raise a claim and open it.',
       pay: 'Every year. The Legacy plan is about ₹35,400 over 10 years. Stop paying and it goes read-only.',
     },
     rows: {
       where: "Soult's servers", open: 'During a death claim', handover: 'Claim and staff approval',
       closes: 'No', price: '₹2,360–7,080 a year', stop: 'Vault goes read-only', originals: 'No',
-      limits: '3 / 20 / 30 by plan', passwords: 'Yes', languages: '9 languages',
+      limits: '3 / 20 / 30 by plan', passwords: 'Yes', memories: 'Yes', languages: '9 languages',
     },
     pick: ['A company to store it in the cloud', 'Executors to log in on their own phones', 'The app in an Indian language'],
     faq: [{ q: 'Can I move from Soult to Collator?', a: 'Yes. Download your documents from Soult while your plan is active, then add them to Collator. Most families finish in an afternoon.' }],
     alt: {
       summary: 'A cloud "digital life vault" for assets, documents, memories and passwords, opened to executors after a death claim.',
       best: 'People who want a company to hold everything', platforms: 'iPhone, Android',
-      where: 'Its servers (AWS Mumbai)', access: 'Executor claim, approved by Soult staff', price: '₹2,360–7,080 a year',
+      where: 'Its servers (AWS Mumbai, for every country)', access: 'Executor claim, approved by Soult staff', price: '₹2,360–7,080 a year',
     },
   },
   {
@@ -125,15 +125,15 @@ const list = [
 const collatorAlt = {
   slug: 'collator', name: 'Collator', mine: true,
   alt: {
-    summary: "Your family's assets, documents, nominees and people, with where every original paper is kept. Nothing goes to a server.",
-    best: 'Families who want full control and no yearly bill', platforms: 'iPhone, Android',
+    summary: "Your family's assets, documents, passwords, nominees and people, across India and 18 other countries, with where every original paper is kept. Nothing goes to a server.",
+    best: 'Families in India and abroad who want full control and no yearly bill', platforms: 'iPhone, Android',
     where: 'On your phone only', access: 'Hand over the phone, or an exported file', price: 'Pay once',
   },
 };
 
 const collatorRows = {
   where: 'Your phone', open: 'Impossible', handover: 'Phone or exported file', closes: 'Yes',
-  price: 'Pay once', stop: 'Nothing changes', originals: 'Yes', limits: 'None', passwords: 'Coming soon',
+  price: 'Pay once', stop: 'Nothing changes', originals: 'Yes', limits: '15 records, then pay once', passwords: 'Yes, on your phone', memories: 'No',
   languages: 'English', will: 'No', android: 'Yes', property: 'Yes', list: 'Yes',
 };
 
@@ -142,7 +142,7 @@ const rowLabels = [
   ['closes', 'Works if the company closes', true], ['price', 'Price', true], ['stop', 'If you stop paying', true],
   ['originals', 'Where originals are kept', true], ['list', 'Full list of what you own', true],
   ['property', 'Property papers, FD receipts, policies', true], ['limits', 'Limits on assets', true],
-  ['android', 'Android', true], ['passwords', 'Passwords and memories', false], ['will', 'Will builder', false],
+  ['android', 'Android', true], ['passwords', 'Passwords', true], ['memories', 'Memories and afterlife notes', false], ['will', 'Will builder', false],
   ['languages', 'Indian languages', false],
 ];
 

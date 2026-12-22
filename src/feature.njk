@@ -15,13 +15,14 @@ eleventyComputed:
   activePage: "{{ f.slug }}"
 ---
 <section class="bg-night pt-14">
-  <div class="max-w-6xl mx-auto px-6 md:px-8 pt-14 pb-16 grid md:grid-cols-2 gap-10 items-center">
+  <div class="max-w-6xl mx-auto px-6 md:px-8 pt-14 pb-16 grid {% if f.videos.length %}md:grid-cols-2{% endif %} gap-10 items-center">
     <div>
       <p class="label-overline text-marigold mb-4">{{ f.label }}</p>
       <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.25rem] mb-5">{{ f.headline }}</h1>
       {% if f.story %}<p class="text-parchment-dim text-[1.0625rem] leading-relaxed mb-8 max-w-md">{{ f.story }}</p>{% endif %}
       {% include "partials/download-buttons.njk" %}
     </div>
+    {% if f.videos.length %}
     <div class="flex justify-center gap-4">
       {% for v in f.videos %}
       <div class="w-full max-w-[260px] aspect-[9/16] rounded-[20px] overflow-hidden bg-black border border-night-line">
@@ -29,6 +30,7 @@ eleventyComputed:
       </div>
       {% endfor %}
     </div>
+    {% endif %}
   </div>
 </section>
 

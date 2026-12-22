@@ -2,6 +2,7 @@
 title: "DigiLocker vs a family vault app: what DigiLocker covers and what it doesn't"
 description: "DigiLocker is brilliant for official copies and statements. Here's what it doesn't cover, and how to fill the gap."
 date: 2026-12-07
+updated: 2026-12-22
 ---
 
 *Disclosure: I build Collator, a family vault app. DigiLocker isn't a competitor so much as a neighbour. Most families should use both. Details below are from DigiLocker and Zerodha Varsity's guide to DigiLocker nominees (December 2026).*
@@ -28,3 +29,5 @@ The handover is yours: your family picks up your phone, or you export the whole 
 2. Keep the full list in Collator, including a line that says "statements are in DigiLocker, nominee: Priya".
 
 Side-by-side: [collator.app/compare/digilocker/](/compare/digilocker/)
+
+**Updated 22 December 2026:** Collator 3.1 adds passwords, kept on the record they open and behind Face ID on every open, plus papers from 18 countries beyond India and amounts in 56 currencies. See [what's new in 3.1](/blog/collator-3-1/).

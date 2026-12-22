@@ -2,6 +2,7 @@
 title: "Soult Digital review (2026): an honest look from a competitor"
 description: "What Soult Digital does well, what to check before you pay, and who it suits. From the people who build Collator."
 date: 2026-12-06
+updated: 2026-12-22
 ---
 
 *Disclosure: I build Collator, an app in the same category. I've tried to describe Soult fairly, using its own website and App Store listing (December 2026). Where Soult is the better choice, I say so.*
@@ -21,14 +22,17 @@ Soult calls itself a "digital life vault". You list your assets, documents, insu
 3. **The cheaper plans have limits.** Foundation allows 20 assets and Legacy allows 30. A family with several FDs, policies and mutual fund folios uses that up quickly.
 4. **Executors see everything.** Showing each person only some items is on Soult's roadmap, not in the app yet.
 5. **Your family's access depends on Soult.** A claim needs Soult to be running, to still hold your data, and to have staff to approve it, perhaps decades from now.
-6. **The certifications aren't finished.** ISO 27001 and SOC 2 are "in progress" and the penetration test is "planned", according to Soult's own pages.
+6. **The certifications aren't finished.** Soult's security page lists ISO 27001 certification as "in progress" and SOC 2 as roadmap work.
+7. **Every vault is stored in India.** Soult's security page says it runs from one AWS region, Mumbai, "and every vault is stored there, for every user, wherever they are". That matters if you live in the UAE or the US.
 
 ## Who Soult suits
 You want a company to keep everything in the cloud and hand it over after you die, and you're comfortable paying each year for that.
 
 ## The alternative I build
-Collator does the opposite. Everything stays on your phone: no account, no server, nothing that we or anyone else can open. It also notes where each *original* paper is kept (which locker, which drawer, which relative), because a bank asks for the original passbook, not a scan. You buy it once.
+Collator does the opposite. Everything stays on your phone: no account, no server, nothing that we can open. Since version 3.1 it keeps passwords too. It also notes where each *original* paper is kept (which locker, which drawer, which relative), because a bank asks for the original passbook, not a scan. You buy it once.
 
 Handing it over is up to you. Your family can pick up your phone, or you can export the whole vault into one file and give it to your executor now: on a pen drive, by email, or kept with your Will. They import it and see everything. No death claim, no approval, and nothing depends on my company still existing.
 
 There's a full side-by-side at [collator.app/compare/soult/](/compare/soult/).
+
+**Updated 22 December 2026:** Collator 3.1 adds passwords, kept on the record they open and behind Face ID on every open, plus papers from 18 countries beyond India and amounts in 56 currencies. See [what's new in 3.1](/blog/collator-3-1/).
