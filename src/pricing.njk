@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
 title: "Collator pricing: 15 records, then pay once"
-description: "A Collator vault holds 15 records. Collator Lifetime then removes the limit with one payment: ₹999 in India, $29.99 in the US, AED 79.99 in the UAE."
+eleventyComputed:
+  description: "A Collator vault holds 15 records. Collator Lifetime then removes the limit with one payment: {{ prices.by.IN.label | safe }} in India, {{ prices.by.US.label | safe }} in the US, {{ prices.by.AE.label | safe }} in the UAE."
 ogUrl: "https://collator.app/pricing/"
 permalink: "/pricing/"
 ctaHref: "#download"
@@ -37,13 +38,14 @@ faq:
       <table class="w-full text-left text-[.9375rem]">
         <thead><tr><th class="py-4 pr-4 label-overline text-muted font-medium">Where you buy</th><th class="py-4 label-overline text-muted font-medium">One payment</th></tr></thead>
         <tbody>
-          {% for row in [["India", "₹999"], ["United States", "$29.99"], ["United Arab Emirates", "AED 79.99"], ["Saudi Arabia", "SAR 79.99"], ["Qatar", "QAR 79.99"], ["Kuwait, Bahrain and Oman", "US$19.99"], ["Everywhere else", "The store's local price, set from $29.99"]] %}
-          <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink">{{ row[0] }}</td><td class="py-4 text-ink tabular-nums">{{ row[1] }}</td></tr>
+          {% for p in prices.list %}
+          <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink">{{ p.region }}</td><td class="py-4 text-ink tabular-nums">{{ p.label }}</td></tr>
           {% endfor %}
+          <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink">Everywhere else</td><td class="py-4 text-ink">The store's local price, set from {{ prices.by.US.label }}</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="text-muted text-[.875rem] mt-6">Launch prices, through the App Store or Google Play. The store shows the final price in your currency, with tax where it applies.</p>
+    <p class="text-muted text-[.875rem] mt-6">Launch prices on the App Store. On Google Play, Collator Lifetime goes on sale in India first and in other countries soon after. The store shows the final price in your currency, with tax where it applies.</p>
   </div>
 </section>
 
@@ -76,13 +78,14 @@ faq:
       <table class="w-full text-left text-[.9375rem]">
         <thead><tr><th class="py-4 pr-4"></th><th class="py-4 pr-4 label-overline text-muted font-medium">Price</th><th class="py-4 label-overline text-muted font-medium">Over 10 years</th></tr></thead>
         <tbody>
-          <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink font-medium">Collator</td><td class="py-4 pr-4 text-ink">₹999 once</td><td class="py-4 text-ink">₹999</td></tr>
+          <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink font-medium">Collator</td><td class="py-4 pr-4 text-ink">{{ prices.by.IN.label }} once</td><td class="py-4 text-ink">{{ prices.by.IN.label }}</td></tr>
           <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink"><a href="/compare/soult/" class="hover:text-marigold-deep">Soult Legacy</a></td><td class="py-4 pr-4 text-dim">₹3,540 a year with GST</td><td class="py-4 text-dim">₹35,400</td></tr>
           <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink"><a href="/compare/everplans/" class="hover:text-marigold-deep">Everplans Premium</a></td><td class="py-4 pr-4 text-dim">$99.99 a year</td><td class="py-4 text-dim">$999.90</td></tr>
           <tr class="border-t border-hair"><td class="py-4 pr-4 text-ink"><a href="/compare/trustworthy/" class="hover:text-marigold-deep">Trustworthy Gold</a></td><td class="py-4 pr-4 text-dim">$20 a month, paid yearly</td><td class="py-4 text-dim">$2,400</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="text-muted text-[.875rem] mt-6">The paid plan each family would pick for a full vault. Everplans' base plan holds 3 items and Trustworthy's lowest plan holds 2 GB, both at no charge. Dollar prices are in US dollars.</p>
   </div>
 </section>
 

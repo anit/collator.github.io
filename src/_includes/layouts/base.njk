@@ -66,9 +66,8 @@
         "applicationCategory": "UtilitiesApplication",
         "publisher": { "@id": "{{ site.url }}/#org" },
         "offers": [
-          { "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "999", "priceCurrency": "INR", "eligibleRegion": "IN", "url": "{{ site.url }}/pricing/" },
-          { "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "29.99", "priceCurrency": "USD", "eligibleRegion": "US", "url": "{{ site.url }}/pricing/" },
-          { "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "79.99", "priceCurrency": "AED", "eligibleRegion": "AE", "url": "{{ site.url }}/pricing/" }
+          {% for code in prices.headline %}{% set p = prices.by[code] %}{ "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "{{ p.amount }}", "priceCurrency": "{{ p.currency }}", "eligibleRegion": "{{ p.code }}", "url": "{{ site.url }}/pricing/" }{% if not loop.last %},
+          {% endif %}{% endfor %}
         ],
         "sameAs": ["{{ site.stores.appStore }}", "{{ site.stores.googlePlay }}"]
       }

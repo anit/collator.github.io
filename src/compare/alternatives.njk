@@ -9,8 +9,8 @@ permalink: "/compare/{{ c.slug }}-alternatives/"
 ctaHref: "#download"
 hideCaption: true
 eleventyComputed:
-  title: "{{ c.name }} alternatives {{ c.altFor }} (2026): {{ c.alternatives.length }} compared"
-  description: "Alternatives to {{ c.full }} for Indian families, compared by where your data lives, how your family gets access and what it costs."
+  title: "{{ c.name | safe }} alternatives {{ c.altFor | safe }} (2026): {{ c.alternatives.length }} compared"
+  description: "Alternatives to {{ c.full | safe }} for Indian families, compared by where your data lives, how your family gets access and what it costs."
   ogTitle: "{{ c.name }} alternatives {{ c.altFor }}"
   ogUrl: "https://collator.app/compare/{{ c.slug }}-alternatives/"
 ---

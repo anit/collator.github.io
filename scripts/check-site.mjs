@@ -20,8 +20,11 @@ const WARN_RULES = [
   [/,\s[A-Za-z][^,.;:!?()]{0,30},\s(and|or)\s/, 'possible serial comma'],
 ];
 
-const COMPETITOR = /Soult|DigiLocker|Everplans|Trustworthy|GoodTrust|Bitwarden|1Password|Apple|Google|KMS/;
-const COMPETITOR_FACTS = new Set(['never call Collator free; competitor facts need an allowed phrase', 'never claim encryption']);
+const RIVALS = 'Soult|DigiLocker|Everplans|Trustworthy|GoodTrust|Bitwarden|1Password';
+const COMPETITOR_FACTS = new Map([
+  ['never call Collator free; competitor facts need an allowed phrase', new RegExp(RIVALS)],
+  ['never claim encryption', new RegExp(`${RIVALS}|Apple|Google|KMS`)],
+]);
 
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'];
 
@@ -56,7 +59,7 @@ const checkCopy = (file, text) => {
   for (const s of sentences) {
     for (const [re, why] of COPY_RULES) {
       if (!re.test(s)) continue;
-      if (COMPETITOR_FACTS.has(why) && COMPETITOR.test(s) && !/Collator/.test(s)) continue;
+      if (COMPETITOR_FACTS.get(why)?.test(s) && !/Collator/.test(s)) continue;
       fail(file, `${why}: "${s.trim().slice(0, 140)}"`);
     }
     for (const [re, why] of WARN_RULES) {
@@ -68,6 +71,8 @@ const checkCopy = (file, text) => {
 const titles = new Map();
 for (const file of pages) {
   const html = fs.readFileSync(file, 'utf8');
+  const doubled = html.match(/&amp;(#\d+|#x[0-9a-f]+|[a-z]+);/i);
+  if (doubled) fail(file, `double-escaped entity ${doubled[0]}`);
   if (/http-equiv="refresh"|<meta name="robots" content="noindex/.test(html)) continue;
   checkCopy(file, visibleText(html));
 

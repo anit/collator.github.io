@@ -9,9 +9,9 @@ permalink: "/compare/{{ c.slug }}/"
 ctaHref: "#download"
 hideCaption: true
 eleventyComputed:
-  title: "Collator vs {{ c.name }}: which family vault fits you? (2026)"
-  description: "Collator and {{ c.full }} side by side: where your data lives, how your family gets it, what it costs and which one suits you."
-  ogTitle: "Collator vs {{ c.name }}"
+  title: "Collator vs {{ c.name | safe }}: which family vault fits you? (2026)"
+  description: "Collator and {{ c.full | safe }} side by side: where your data lives, how your family gets it, what it costs and which one suits you."
+  ogTitle: "Collator vs {{ c.name | safe }}"
   ogUrl: "https://collator.app/compare/{{ c.slug }}/"
 ---
 {% set CK = "w-4 h-4 mt-[3px] shrink-0 text-marigold-deep" %}

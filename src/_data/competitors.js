@@ -33,18 +33,18 @@ const list = [
     full: 'Everplans',
     altFor: 'for NRI families',
     source: "everplans.com's pricing, FAQ and security pages",
-    hero: "Everplans keeps your family's plan on its servers and shares it with Deputies you choose.",
+    hero: "Everplans keeps your family's plan online and shares it with Deputies you choose.",
     cards: {
-      data: "On Everplans' servers. Everplans says its administrators can never see what you fill in.",
+      data: "Online, with Everplans. Everplans says its administrators can never see what you fill in.",
       closes: 'Your Deputies reach your plan through Everplans, so it has to be running.',
       pay: 'The base plan holds 3 items. Premium is $99.99 a year.',
     },
     rows: {
-      where: "Everplans' servers", open: 'Says its administrators can\'t', handover: 'Deputies you choose',
-      closes: 'No', price: '$99.99 a year for Premium', limits: '3 items on the base plan', android: 'Yes', india: 'US-focused',
+      where: 'Online, with Everplans', open: 'Says its administrators can\'t', handover: 'Deputies you choose',
+      closes: 'Needs Everplans running', price: '$99.99 a year for Premium', limits: '3 items on the base plan', android: 'Yes', india: 'Not mentioned',
     },
     pick: ['Guided checklists for US paperwork', 'Several Deputies who can see your plan now', 'A web version as well as the apps'],
-    faq: [{ q: 'Does Everplans work for Indian families?', a: "Everplans is a US service priced in dollars, and its site doesn't mention India, Indian nominees or Indian document types. Collator covers India and 18 other countries, including the US, in one vault." }],
+    faq: [{ q: 'Does Everplans work for Indian families?', a: "Everplans is priced in dollars, and its pricing, FAQ and security pages don't mention India, Indian nominees or Indian document types. Collator covers India and 18 other countries, including the US, in one vault." }],
     alt: {
       summary: 'A US planning service with checklists, shared with Deputies you choose.',
       best: 'US families who want checklists and shared access', platforms: 'iPhone, Android, web',
@@ -57,18 +57,18 @@ const list = [
     full: 'Trustworthy',
     altFor: 'for NRI families',
     source: "trustworthy.com's pricing, FAQ and security pages",
-    hero: "Trustworthy keeps your family's documents on its servers and opens them to collaborators after a verified death.",
+    hero: "Trustworthy keeps your family's documents online, with cloud partners, and opens them to collaborators after a verified death.",
     cards: {
-      data: "On Trustworthy's servers, using cloud partners. Trustworthy says its team can't see passwords or account numbers.",
+      data: "Online, with Trustworthy's cloud partners. Trustworthy says its team can't see passwords or account numbers.",
       closes: 'Your family needs Trustworthy running to check the death certificate and give them Legacy Access.',
       pay: 'Silver $10, Gold $20 or Platinum $40 a month, paid yearly. If it lapses, you resubscribe to get back in.',
     },
     rows: {
-      where: "Trustworthy's servers", open: "Says its team can't see passwords", handover: 'Death certificate and ID check',
-      closes: 'No', price: '$10 to $40 a month, paid yearly', stop: 'Resubscribe to get back in', android: 'Yes', passwords: 'Yes', india: 'US-focused',
+      where: "Trustworthy's cloud partners", open: "Says its team can't see passwords", handover: 'Death certificate and ID check',
+      closes: 'Needs Trustworthy running', price: '$10 to $40 a month, paid yearly', stop: 'Resubscribe to get back in', android: 'Yes', passwords: 'Yes', india: 'Not mentioned',
     },
     pick: ['Family members with their own logins', 'A concierge to help you organise (Platinum)', 'Breach alerts on stored passwords'],
-    faq: [{ q: 'Can Trustworthy hold Indian documents?', a: "You can upload any file. But Trustworthy is a US service priced in dollars, and its site doesn't mention Indian nominees, legal heirs or Indian document types. Collator records those next to your US papers." }],
+    faq: [{ q: 'Can Trustworthy hold Indian documents?', a: "You can upload any file. But Trustworthy is a San Francisco company priced in dollars, and its pages don't mention Indian nominees, legal heirs or Indian document types. Collator records those next to your US papers." }],
     alt: {
       summary: 'A US family vault for documents, accounts and estate papers. Collaborators get Legacy Access after a verified death.',
       best: 'US households who want several logins and a concierge', platforms: 'iPhone, Android, web',
@@ -105,9 +105,9 @@ const list = [
 const collatorAlt = {
   slug: 'collator', name: 'Collator', mine: true,
   alt: {
-    summary: "Your family's assets, documents, passwords, nominees and people, across India and 18 other countries, with where every original paper is kept. It stays on your phone, with no Collator server.",
+    summary: "Your family's assets, documents, passwords and people, across India and 18 other countries, with who inherits each and where every original paper is kept. It stays on your phone, with no Collator server.",
     best: 'Families in India and abroad who want full control and no yearly bill', platforms: 'iPhone, Android',
-    where: 'On your phone only', access: 'Hand over the phone, or an exported file', price: 'Pay once',
+    where: 'On your phone', access: 'Hand over the phone, or an exported file', price: 'Pay once',
   },
 };
 

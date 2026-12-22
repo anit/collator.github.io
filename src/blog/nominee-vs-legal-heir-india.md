@@ -8,7 +8,7 @@ faq:
   - q: "How many nominees can I add to a bank account?"
     a: "Up to four, since 1 November 2025, under the Banking Laws (Amendment) Act, 2025. You can name them together, each with a share, or one after another."
   - q: "What happens if there's no nominee?"
-    a: "The family usually has to prove who the heirs are, often with a succession certificate. That can take 3 to 6 months and cost ₹30,000 to ₹1.5 lakh."
+    a: "The family usually has to prove who the heirs are, often with a succession certificate from a court."
   - q: "Does a Will override a nomination?"
     a: "For shares, the 2023 ruling says succession law decides, so the nominee holds them for the heirs under the Will or, with no Will, under the law. Ask a lawyer about your own case."
 ---
@@ -18,14 +18,14 @@ faq:
 A nominee is the person a bank, fund or company pays when the account holder dies. A legal heir is the person who is entitled to keep the money, under the Will or, if there's no Will, under succession law. They're often the same person. When they aren't, the family finds out at the worst time.
 
 ## What the Supreme Court said in 2023
-In *Shakti Yezdani v. Jayanand Jayant Salgaonkar* (14 December 2023), the Supreme Court held that a nominee for shares doesn't become their absolute owner. The company can pay the nominee and be done, but the nominee holds the shares for the legal heirs, and succession law decides who keeps them. ([Judgment](https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf))
+In *Shakti Yezdani v. Jayanand Jayant Salgaonkar* (14 December 2023), the Supreme Court held that a nominee for shares doesn't become their absolute owner. The company can pay the nominee and be done, but the nominee holds the shares for the legal heirs, and succession law decides who keeps them. The judgment notes that courts have taken the same view of other nominations, including bank deposits under the Banking Regulation Act. ([Judgment](https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf))
 
 ## Up to four nominees on a bank account
 Since 1 November 2025, the Banking Laws (Amendment) Act, 2025 lets you name up to four nominees on a bank deposit, either together with a share each or one after another. Lockers and articles in safe custody can have nominees too. ([Finance Ministry, via PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2181734))
 
 ## Where it goes wrong
-- **No nominee.** The family has to prove who the heirs are, often with a succession certificate. That can take 3 to 6 months and cost ₹30,000 to ₹1.5 lakh. ([ClearTax](https://cleartax.in/s/succession-certificate-format))
-- **A nominee who isn't the heir.** A mother named on an account before her son married can collect the money, but his wife and children may be the heirs. She then holds it for them, which can strain a family.
+- **No nominee.** The family has to prove who the heirs are, often with a succession certificate from a court.
+- **A nominee who isn't the heir.** A mother named on her son's account before he married can collect the money, but his wife and children may also be legal heirs. The nomination doesn't take that away, and families fall out over it.
 - **An old nominee.** Nominees set at account opening are rarely updated after a marriage, a birth or a death.
 
 ## A 20-minute check

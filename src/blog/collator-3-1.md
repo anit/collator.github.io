@@ -54,7 +54,7 @@ Valuations, purchase costs, income and loans keep their own currency, from 56. N
 Setup takes three steps: your name, the countries your family has papers in, and the currency for totals. Or explore first with the Malhotra family, a made-up NRI household with papers in India, the US, Canada, the UK and the UAE.
 
 ## What it costs
-A vault holds 15 records, counting assets and current documents. People, places, passwords, files and the sample family never count. After that, Collator Lifetime is a one-time purchase: ₹999 in India, $29.99 in the US and AED 79.99 in the UAE. Viewing, editing, export and restore always work, whether you buy it or not. [Pricing](/pricing/).
+A vault holds 15 records, counting assets and current documents. People, places, passwords, files and the sample family never count. After that, Collator Lifetime is a one-time purchase: {{ prices.by.IN.label }} in India, {{ prices.by.US.label }} in the US and {{ prices.by.AE.label }} in the UAE. Viewing, editing, export and restore always work, whether you buy it or not. [Pricing](/pricing/).
 
 ## What hasn't changed
 Your vault lives on your phone. There's no Collator account and no Collator server, so there's nothing for us to open. You hand it over your way: the phone itself, or one exported file for your executor.
