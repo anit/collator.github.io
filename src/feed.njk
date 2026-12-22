@@ -1,0 +1,25 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Collator blog</title>
+  <subtitle>Guides and comparisons for Indian families, in India and abroad, organising what they own and where the papers are.</subtitle>
+  <link href="{{ site.url }}/feed.xml" rel="self"/>
+  <link href="{{ site.url }}/blog/"/>
+  <id>{{ site.url }}/blog/</id>
+  {% set newest = collections.posts | last %}<updated>{{ (newest.data.updated or newest.date) | isoDate }}</updated>
+  <author><name>Collator by R41</name></author>
+  {%- for post in collections.posts | reverse %}
+  <entry>
+    <title>{{ post.data.title }}</title>
+    <link href="{{ site.url }}{{ post.url }}"/>
+    <id>{{ site.url }}{{ post.url }}</id>
+    <published>{{ post.date | isoDate }}</published>
+    <updated>{{ (post.data.updated or post.date) | isoDate }}</updated>
+    <summary>{{ post.data.description }}</summary>
+    <content type="html">{{ post.content | absolute }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

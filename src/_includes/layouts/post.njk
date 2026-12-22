@@ -33,18 +33,33 @@ layout: layouts/base.njk
     </div>
   </section>
   {% endif %}
+  {% set others = [] %}
+  {% for p in collections.posts | reverse %}{% if p.url != page.url and others.length < 3 %}{% set others = (others.push(p), others) %}{% endif %}{% endfor %}
+  <section class="bg-canvas pb-16 px-6 md:px-8">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-bold tracking-tight text-[1.75rem] leading-[1.15] mb-6 text-ink">Read next</h2>
+      <div class="grid grid-cols-1 gap-3">
+        {% for p in others %}
+        <a href="{{ p.url }}" class="block bg-card border border-hair rounded-[16px] p-5 hover:border-marigold-deep transition-colors">
+          <p class="font-semibold text-[1rem] text-ink mb-1">{{ p.data.title }}</p>
+          <p class="text-dim text-[.9375rem] leading-relaxed">{{ p.data.description }}</p>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
 </article>
 
 <section class="bg-tint border-y border-hair py-16 px-6 md:px-8">
   <div class="max-w-3xl mx-auto">
     <h2 class="font-bold tracking-tight text-[1.75rem] leading-[1.15] mb-3 text-ink">Your family's list, on your phone.</h2>
-    <p class="text-dim text-[1.0625rem] leading-relaxed mb-8 max-w-xl">Assets, documents, passwords, nominees and where every original is kept, in India and 18 other countries. Nothing goes to a server. You pay once.</p>
+    <p class="text-dim text-[1.0625rem] leading-relaxed mb-8 max-w-xl">Assets, documents, passwords, nominees and where every original is kept, in India and 18 other countries. It stays on your phone, with no Collator server. Start with 15 records, then <a href="/pricing/" class="text-marigold-deep underline-offset-4 hover:underline">pay once</a>.</p>
     {% include "partials/download-buttons.njk" %}
   </div>
 </section>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"description":{{ description | dump | safe }},"datePublished":"{{ page.date.toISOString().slice(0, 10) }}","author":{"@type":"Organization","name":"Collator by R41","url":"{{ site.url }}"},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"{% if updated %},"dateModified":"{{ updated }}"{% endif %}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"description":{{ description | dump | safe }},"datePublished":"{{ page.date.toISOString().slice(0, 10) }}","dateModified":"{{ ((updated or page.date) | isoDate).slice(0, 10) }}","inLanguage":"en","image":"{{ site.url }}{{ ogImage or '/assets/og-image.png' }}","author":{"@type":"Organization","name":"Collator by R41","url":"{{ site.url }}"},"publisher":{"@id":"{{ site.url }}/#org"},"about":{"@id":"{{ site.url }}/#app"},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"}
 </script>
 {% if faq %}<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for item in faq %}{"@type":"Question","name":{{ item.q | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | dump | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}

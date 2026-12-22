@@ -1,9 +1,10 @@
 module.exports = [
   {
     slug: 'documents',
+    reads: [['digilocker-vs-family-vault-app', 'DigiLocker vs a family vault app'], ['nri-family-document-checklist', 'The NRI family document checklist']],
     label: 'Documents',
-    title: 'Family Document Organiser App: Find Any Paper in Seconds | Collator',
-    description: 'Aadhaar, PAN, passport, RC, LIC policy, sale deed. Snap it, file it, find it in two taps. Never leaves your phone.',
+    title: 'Family document organiser: find any paper in two taps | Collator',
+    description: 'Aadhaar, PAN, passport, RC, LIC policy and sale deed. Photograph it, file it and find it in two taps. It stays on your phone.',
     headline: "Where's Papa's LIC policy?",
     story: 'Passport renewal. First question at the counter: "Old passport dikhaiye."',
     videos: [
@@ -16,20 +17,21 @@ module.exports = [
       { icon: 'search', title: 'Find it', text: 'Search by name, number or person. Two taps.' },
     ],
     faq: [
-      { q: 'Is it like DigiLocker?', a: "DigiLocker holds the government's copies. Collator holds everything else: your policies, deeds, FD receipts and old passports, and who they belong to." },
-      { q: 'Where are my files stored?', a: 'On your phone. Nothing is uploaded.' },
+      { q: 'Is it like DigiLocker?', a: "DigiLocker holds the government's copies. Collator holds everything else: your policies, deeds, FD receipts and old passports, with who they belong to." },
+      { q: 'Where are my files stored?', a: 'On your phone. Nothing goes to Collator. A backup goes only to your own iCloud or Google account, and only if you make one.' },
     ],
   },
   {
     slug: 'assets',
+    reads: [['net-worth-rupees-and-dollars', 'One family net worth in rupees and dollars'], ['best-family-document-apps-india', 'Best family document apps for Indian families']],
     label: 'Assets',
-    title: 'Family Asset List App: Track Every Account, FD and Property | Collator',
+    title: 'Family asset list: every account, FD and property | Collator',
     description: '₹1.84 lakh crore lies unclaimed in India. Keep one list of every flat, FD, PPF, fund and policy, with who owns it and who gets it.',
     headline: '₹1.84 lakh crore lies unclaimed. Keep yours off that list.',
     story: 'Deposits, insurance, PF and shares that families forgot, or never knew about. (Finance Ministry, October 2025)',
     videos: [{ id: 'Twre0bl8nOo', title: 'Everything you own, in one list' }],
     points: [
-      { icon: 'list', title: 'One list', text: 'Flat, car, savings, FD, PPF, mutual funds, gold.' },
+      { icon: 'list', title: 'One list', text: 'Flat, car, savings, FD, PPF, mutual funds and policies.' },
       { icon: 'user-check', title: 'Owner and heir', text: 'Tap any item to see who owns it and who gets it.' },
       { icon: 'timer', title: 'Ten seconds', text: "That old co-op bank account? Add it now, before it's forgotten." },
     ],
@@ -40,12 +42,17 @@ module.exports = [
   },
   {
     slug: 'passwords',
+    reads: [['leave-passwords-to-family', 'How to leave your passwords to your family'], ['collator-3-1', 'What\'s new in Collator 3.1']],
     label: 'Passwords',
-    title: 'Family Password Keeper: Leave Your Logins Where Your Family Will Look | Collator',
-    description: "Net banking login on the bank account, locker PIN on the locker. Every open asks for Face ID. A recovery key for your Will file. Stays on your phone.",
+    title: 'Passwords for your family, on the accounts they open | Collator',
+    description: "The net banking login on the bank account, the PIN on the locker. Every open asks for Face ID, and a recovery key kept with your Will opens them on a new phone.",
     headline: "Your Legacy Contact won't get your passwords.",
     story: "Apple's Legacy Contact can't see passwords or passkeys in iCloud Keychain. (Apple Support, September 2026) Collator keeps each login on the account it opens.",
     videos: [],
+    shots: [
+      { file: 'passwords_on_record', alt: 'An EPF account in Collator with its EPFO portal login, owner and legal heir' },
+      { file: 'passwords_detail_hidden', alt: 'The EPFO login in Collator, password hidden, with where two-step codes come from' },
+    ],
     points: [
       { icon: 'key-round', title: 'On the record it opens', text: 'The net banking login sits on the bank account. The PIN sits on the locker. The Wi-Fi password sits on the house.' },
       { icon: 'scan-face', title: 'Face ID, every time', text: 'Every open asks for Face ID or a fingerprint. Shown values hide after 30 seconds, and copies clear from the clipboard.' },
@@ -59,12 +66,16 @@ module.exports = [
   },
   {
     slug: 'countries',
+    reads: [['nri-family-document-checklist', 'The NRI family document checklist'], ['indian-family-in-the-us-documents', 'Indian family in the US'], ['indian-family-in-the-uk-documents', 'Indian family in the UK'], ['indian-family-in-the-uae-documents', 'Indian family in the UAE']],
     label: 'Countries and currencies',
-    title: 'NRI Family Vault App: Indian and Foreign Papers in One Place, 18 Countries | Collator',
-    description: 'US, UK, UAE, Canada, Singapore, Australia and 12 more. SSN and 401(k), NI and ISA, Emirates ID and gratuity, next to the flat in Pune. Every amount in its own currency.',
+    title: 'NRI family vault: Indian and foreign papers in one app | Collator',
+    description: 'SSN and 401(k), NI and ISA, Emirates ID and gratuity, next to the flat in Pune. 18 countries beyond India, and every amount in its own currency.',
     headline: 'Home is two countries now. So are your papers.',
     story: 'Turn on a country and its papers appear, with official guides for what to do next. India is always on.',
     videos: [],
+    shots: [
+      { file: 'onboarding_05_setup_countries', alt: 'Collator setup asking which countries outside India the family has papers in' },
+    ],
     points: [
       { icon: 'globe', title: '18 countries beyond India', text: 'SSN and 401(k), NI number and ISA, Emirates ID and gratuity, CPF, superannuation, FBAR and T1135.' },
       { icon: 'coins', title: 'Every amount in its own currency', text: '56 currencies. One approximate total in your currency, plus what you hold in each: ₹9.50 Cr + $250K.' },
@@ -78,9 +89,10 @@ module.exports = [
   },
   {
     slug: 'nominees',
+    reads: [['nominee-vs-legal-heir-india', 'Nominee vs legal heir in India: who keeps the money']],
     label: 'Nominees and heirs',
-    title: 'Nominee vs Legal Heir: Check Your Family’s Gaps | Collator',
-    description: "A nominee isn't the owner; your Will decides. Collator shows every account with no heir and every policy with no nominee, so you can fix them.",
+    title: "Nominee vs legal heir: find your family's gaps | Collator",
+    description: "A nominee isn't the owner. Collator records the owners and legal heirs on every asset, and counts every asset with no heir, so you know what to fix.",
     headline: "It took them four months to find Dad's bank accounts.",
     story: 'Two banks nobody knew about. An FD found through a letter to the old house. A 22-year-old PPF account they nearly missed. (r/personalfinanceindia)',
     videos: [
@@ -88,19 +100,21 @@ module.exports = [
       { id: 'j58dc3S1Dn0', title: 'It all connects' },
     ],
     points: [
-      { icon: 'scan-search', title: 'See the gaps', text: 'Assets with no heir, policies with no nominee, counted.' },
-      { icon: 'mouse-pointer-click', title: 'Fix in a tap', text: 'Pick the person. Save. The count drops.' },
+      { icon: 'scan-search', title: 'See the gaps', text: 'Assets with no legal heir and property with no deed in the vault, counted.' },
+      { icon: 'mouse-pointer-click', title: 'Name the heir', text: 'Pick the person and their share on the asset. The count drops.' },
       { icon: 'scroll-text', title: 'Link the Will', text: 'Who gets what, written down where the family can see it.' },
     ],
     faq: [
       { q: 'Is a nominee the legal owner?', a: 'No. A nominee collects the money. The legal heirs, or the Will, decide who keeps it.' },
       { q: 'Does Collator make a Will?', a: 'No. It records what you own and links to your Will. Get the Will drafted by a lawyer.' },
+      { q: 'How many nominees can a bank account have?', a: 'Up to four, since 1 November 2025, under the Banking Laws (Amendment) Act, 2025. You can name them together, each with a share, or one after another.' },
     ],
   },
   {
     slug: 'originals',
+    reads: [['server-or-phone-family-vault', 'Server-held vs on-device family vaults']],
     label: 'Where originals are kept',
-    title: 'Where Are the Original Documents? Track Every Original | Collator',
+    title: 'Where are the original documents? Track every one | Collator',
     description: 'Sale deed with the bank, Will in the locker, birth certificate in Jaipur. Record where every original is kept and who has the key.',
     headline: 'Sale deed? With the bank. Will? Locker B-47.',
     story: "He kept every paper to himself. When he died suddenly, his family couldn't find any of it, not even the Aadhaar cards. (r/india)",
@@ -121,7 +135,7 @@ module.exports = [
   {
     slug: 'reminders',
     label: 'Renewal reminders',
-    title: 'Insurance and Passport Renewal Reminder App | Collator',
+    title: 'Insurance and passport renewal reminders | Collator',
     description: 'Car insurance, health policy, passport, FD maturity. Collator counts down and reminds you before anything lapses.',
     headline: 'His car insurance lapsed. Days later, a crash.',
     story: 'No valid insurance meant the owner paid for all of it. (Team-BHP)',
@@ -129,7 +143,7 @@ module.exports = [
     points: [
       { icon: 'calendar-clock', title: 'Every expiry, counted down', text: 'Insurance, passport, licence, FD.' },
       { icon: 'bell-ring', title: 'Reminded first', text: 'A week before, not the day after.' },
-      { icon: 'refresh-cw', title: 'Renew in a tap', text: 'New date, save, and the countdown starts again.' },
+      { icon: 'refresh-cw', title: 'Renew in a tap', text: 'New date, save and the countdown starts again.' },
     ],
     faq: [
       { q: 'Do I have to set each reminder?', a: 'You enter the expiry date once, when you add the document. Collator handles the countdown from there.' },
@@ -139,7 +153,7 @@ module.exports = [
   {
     slug: 'emergency',
     label: 'Emergency essentials',
-    title: 'Documents Needed for Hospital Admission, Ready in Two Taps | Collator',
+    title: 'Documents for hospital admission, ready in two taps | Collator',
     description: 'Aadhaar, PAN, health insurance card and policy number, ready to show or share at the hospital desk. Pin it before you need it.',
     headline: 'Hospital desk. 11 PM. "Policy number? Jaldi."',
     story: '',
@@ -150,14 +164,14 @@ module.exports = [
       { icon: 'pin', title: 'Pin it', text: 'On Home, before the night you need it.' },
     ],
     faq: [
-      { q: 'What documents does a hospital ask for?', a: 'Usually photo ID, the health insurance card, the policy number, and the TPA details for cashless claims.' },
+      { q: 'What documents does a hospital ask for?', a: 'Usually photo ID, the health insurance card, the policy number and the TPA details for cashless claims.' },
       { q: 'Can I keep a set for my parents?', a: 'Yes. Make one for each person.' },
     ],
   },
   {
     slug: 'people',
     label: 'People to call',
-    title: 'Family Contacts App: LIC Agent, CA, Lawyer, Doctor | Collator',
+    title: 'Family contacts: LIC agent, CA, lawyer and doctor | Collator',
     description: "A family found Dad's insurance policy only when the agent called. Save every advisor: name, role, number.",
     headline: "They found Dad's policy only when the agent called.",
     story: '(r/personalfinanceindia)',

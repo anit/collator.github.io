@@ -1,6 +1,6 @@
 ---
 title: "Indian family in the UAE: the documents to keep in one place"
-description: "For NRIs in Dubai, Abu Dhabi and Sharjah: the UAE papers (Emirates ID, residence visa, gratuity, a UAE Will) and the Indian ones (NRE, PAN, property, nominees), in one list."
+description: "For NRIs in Dubai, Abu Dhabi and Sharjah: the UAE papers (Emirates ID, residence visa, gratuity, a UAE Will) and the Indian ones, in one list."
 date: 2026-12-22
 faq:
   - q: "What happens to end-of-service gratuity if an employee dies in the UAE?"
@@ -46,6 +46,6 @@ An Indian family in the UAE keeps papers in two places: the UAE ones in Dubai, A
 - **Who to call.** The HR manager, the UAE bank's relationship manager, the CA in India.
 
 ## One vault for both
-In [Collator](/countries/), turn on the UAE and its papers appear next to India's: Emirates ID and gratuity among them, beside the NRE account, the flat and the nominees. Each comes with official guides, such as renewing your Emirates ID. Amounts stay in dirhams and rupees, with one approximate family total, and every document records where its original is kept.
+In [Collator](/countries/), turn on the UAE and its papers appear next to India's: Emirates ID and gratuity among them, beside the NRE account, the flat and who inherits each. Each comes with official guides, such as renewing your Emirates ID. Amounts stay in dirhams and rupees, with one approximate family total, and every document records where its original is kept.
 
 It stays on your phone, with no account. For other countries, see the [NRI family document checklist](/blog/nri-family-document-checklist/).

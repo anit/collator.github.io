@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "eleventy && tailwindcss -i src/css/input.css -o _site/css/style.css --minify",
+    "build": "rm -rf _site && eleventy && tailwindcss -i src/css/input.css -o _site/css/style.css --minify && node scripts/check-site.mjs",
+    "check": "node scripts/check-site.mjs --warn",
+    "indexnow": "node scripts/indexnow.mjs",
     "dev": "tailwindcss -i src/css/input.css -o _site/css/style.css --watch & eleventy --serve"
   },
   "devDependencies": {

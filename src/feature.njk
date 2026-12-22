@@ -13,9 +13,10 @@ eleventyComputed:
   description: "{{ f.description }}"
   ogUrl: "https://collator.app/{{ f.slug }}/"
   activePage: "{{ f.slug }}"
+  crumb: "{{ f.label }}"
 ---
 <section class="bg-night pt-14">
-  <div class="max-w-6xl mx-auto px-6 md:px-8 pt-14 pb-16 grid {% if f.videos.length %}md:grid-cols-2{% endif %} gap-10 items-center">
+  <div class="max-w-6xl mx-auto px-6 md:px-8 pt-14 pb-16 grid {% if f.videos.length or f.shots %}md:grid-cols-2{% endif %} gap-10 items-center">
     <div>
       <p class="label-overline text-marigold mb-4">{{ f.label }}</p>
       <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.25rem] mb-5">{{ f.headline }}</h1>
@@ -28,6 +29,14 @@ eleventyComputed:
       <div class="w-full max-w-[260px] aspect-[9/16] rounded-[20px] overflow-hidden bg-black border border-night-line">
         <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
+      {% endfor %}
+    </div>
+    {% elif f.shots %}
+    <div class="flex justify-center gap-4">
+      {% for s in f.shots %}
+      <figure class="w-full max-w-[240px]">
+        <img src="/assets/screens/{{ s.file }}.webp" alt="{{ s.alt }}" width="603" height="1311" loading="{{ 'eager' if loop.first else 'lazy' }}" class="w-full h-auto rounded-[28px] border border-night-line">
+      </figure>
       {% endfor %}
     </div>
     {% endif %}
@@ -62,6 +71,12 @@ eleventyComputed:
       </details>
       {% endfor %}
     </div>
+    {% if f.reads %}
+    <p class="label-overline text-muted mt-10 mb-3">Read more</p>
+    <ul class="space-y-2">
+      {% for r in f.reads %}<li><a href="/blog/{{ r[0] }}/" class="text-marigold-deep text-[.9375rem] underline-offset-4 hover:underline">{{ r[1] }}</a></li>{% endfor %}
+    </ul>
+    {% endif %}
   </div>
 </section>
 

@@ -1,6 +1,6 @@
 ---
 title: "Collator 3.1: passwords, a new Home and 18 countries"
-description: "What's new in Collator 3.1: passwords on the records they open, four Home layouts, search across the whole vault, papers from 18 countries and every amount in its own currency."
+description: "What's new in Collator 3.1: passwords on the records they open, four Home layouts, vault-wide search, 18 countries and every amount in its own currency."
 date: 2026-12-22
 faq:
   - q: "What's new in Collator 3.1?"
@@ -13,20 +13,26 @@ faq:
     a: "India plus the United States, Canada, the United Kingdom, Ireland, Germany, France, the Netherlands, Italy, Spain, Portugal, the UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Singapore and Australia."
 ---
 
-Collator 3.1 is the biggest update since launch. It adds passwords, a Home you can arrange four ways, search across the whole vault, and papers from 18 countries beyond India. Everything still stays on your phone, with no account and no server of ours.
+Collator 3.1 is the biggest update since launch. It adds passwords, four Home layouts, search across the whole vault and papers from 18 countries beyond India. The vault still stays on your phone, with no account and no Collator server.
 
 ## Passwords, on the record they open
-Keep the net banking login on the bank account, the locker PIN on the locker and the Wi-Fi password on the house. There are six kinds: logins (with two-step and backup codes), PINs, passwords, recovery phrases, recovery codes and secure notes.
+Keep the net banking login on the bank account, the locker PIN on the locker and the Wi-Fi password on the house.
+
+<img src="/assets/screens/passwords_on_record.webp" alt="An EPF account in Collator with its EPFO portal login on the same page" width="603" height="1311" loading="lazy" class="w-full max-w-[260px] h-auto rounded-[28px] border border-hair my-8">
+
+There are six kinds: logins (with two-step and backup codes), PINs, passwords, recovery phrases, recovery codes and secure notes.
 
 - **Every open asks for Face ID, Touch ID or your fingerprint,** even with App lock off.
-- **Values don't linger.** A shown value hides again after 30 seconds, and a copied one clears from the clipboard. Recovery phrases can't be copied at all.
+- **Shown values hide again after 30 seconds,** and a copied one clears from the clipboard. Recovery phrases can't be copied at all.
 - **A recovery key for your Will file.** The first time you save a password, Collator shows you a key to write down. It opens your passwords on a new phone.
 - **Already use a password manager?** Mark a login as kept in Apple Passwords, Google Password Manager, 1Password or Bitwarden. Collator notes where it lives without holding the secret.
 
 More on [how passwords work in Collator](/passwords/), and on [leaving your passwords to your family](/blog/leave-passwords-to-family/).
 
-## A Home that fits how you look after the family
-Pick a layout from the button beside your profile picture.
+## Four Home layouts
+Pick one from the button beside your profile picture.
+
+<img src="/assets/screens/home_overview_top.webp" alt="Collator Home in the Overview layout, with Quick access and counts for People, Assets, Documents and Places" width="603" height="1311" loading="lazy" class="w-full max-w-[260px] h-auto rounded-[28px] border border-hair my-8">
 
 - **Overview:** what's there and what's missing, with People, Assets, Documents and Places at a glance.
 - **Everyday:** the one thing that needs you now, then what you opened last and what's coming up.
@@ -37,7 +43,9 @@ Pick a layout from the button beside your profile picture.
 Type "PAN", "SBI locker" or a policy number however it's spaced. Results come grouped by kind: people, assets, documents and places.
 
 ## 18 countries beyond India
-Turn on any country where the family has papers or money. Its own document and account types appear: SSN and 401(k), NI number and ISA, Emirates ID and gratuity, CPF, superannuation, FBAR and T1135. Each comes with official guides for what to do next: 439 actions across 19 countries, each linking to the official page. See [the countries](/countries/), or the [NRI family document checklist](/blog/nri-family-document-checklist/).
+Turn on any country where the family has papers or money. Its own document and account types appear, such as SSN and 401(k), NI number and ISA, Emirates ID and gratuity, CPF, superannuation, FBAR and T1135. There are 439 guides across 19 countries for what to do next, and each links to the official page.
+
+<img src="/assets/screens/onboarding_05_setup_countries.webp" alt="Collator setup asking which countries outside India the family has papers in" width="603" height="1311" loading="lazy" class="w-full max-w-[260px] h-auto rounded-[28px] border border-hair my-8"> See [the countries](/countries/), or the [NRI family document checklist](/blog/nri-family-document-checklist/).
 
 ## Every amount in its own currency
 Valuations, purchase costs, income and loans keep their own currency, from 56. Net worth shows one approximate total in your currency, plus what's held in each: "≈ ₹11.70 Cr, from ₹9.50 Cr + $250K". Rupees read in lakh and crore. More in [one net worth in rupees and dollars](/blog/net-worth-rupees-and-dollars/).
@@ -46,9 +54,9 @@ Valuations, purchase costs, income and loans keep their own currency, from 56. N
 Setup takes three steps: your name, the countries your family has papers in, and the currency for totals. Or explore first with the Malhotra family, a made-up NRI household with papers in India, the US, Canada, the UK and the UAE.
 
 ## What it costs
-A vault holds 15 records, counting assets and current documents. People, places, passwords, files and the sample family never count. After that, Collator Lifetime is a one-time purchase. Viewing, editing, export and restore always work, whether you buy it or not.
+A vault holds 15 records, counting assets and current documents. People, places, passwords, files and the sample family never count. After that, Collator Lifetime is a one-time purchase: ₹999 in India, $29.99 in the US and AED 79.99 in the UAE. Viewing, editing, export and restore always work, whether you buy it or not. [Pricing](/pricing/).
 
 ## What hasn't changed
 Your vault lives on your phone. There's no Collator account and no Collator server, so there's nothing for us to open. You hand it over your way: the phone itself, or one exported file for your executor.
 
-Comparing vault apps? See [Collator vs Soult](/compare/soult/) and the [best family document apps in India](/blog/best-family-document-apps-india/).
+Comparing vault apps? See [Collator vs Soult](/compare/soult/) and the [best family document apps for Indian families](/blog/best-family-document-apps-india/).

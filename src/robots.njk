@@ -5,5 +5,9 @@ eleventyExcludeFromCollections: true
 User-agent: *
 Allow: /
 Disallow: /get/
-
+{% for bot in ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "Amazonbot", "meta-externalagent", "CCBot"] %}
+User-agent: {{ bot }}
+Allow: /
+Disallow: /get/
+{% endfor %}
 Sitemap: {{ site.url }}/sitemap.xml

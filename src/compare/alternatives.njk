@@ -9,16 +9,16 @@ permalink: "/compare/{{ c.slug }}-alternatives/"
 ctaHref: "#download"
 hideCaption: true
 eleventyComputed:
-  title: "{{ c.name }} alternatives in India (2026): 5 options compared"
-  description: "Real alternatives to {{ c.full }} for Indian families, compared by where your data lives, how your family gets access, and what it costs."
-  ogTitle: "{{ c.name }} alternatives in India"
+  title: "{{ c.name }} alternatives {{ c.altFor }} (2026): {{ c.alternatives.length }} compared"
+  description: "Alternatives to {{ c.full }} for Indian families, compared by where your data lives, how your family gets access and what it costs."
+  ogTitle: "{{ c.name }} alternatives {{ c.altFor }}"
   ogUrl: "https://collator.app/compare/{{ c.slug }}-alternatives/"
 ---
 <section class="bg-night pt-14">
   <div class="max-w-3xl mx-auto px-6 md:px-8 pt-16 pb-16">
     <p class="label-overline text-marigold mb-4">Updated {{ c.checked | replace("6 ", "") }}</p>
-    <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.75rem] mb-6">{{ c.name }} alternatives in India</h1>
-    <p class="text-parchment-dim text-[1.0625rem] leading-relaxed max-w-xl">Five apps that keep track of your family's assets and papers for the day they're needed. The big difference is where your data lives and who decides when your family sees it.</p>
+    <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.75rem] mb-6">{{ c.name }} alternatives {{ c.altFor }}</h1>
+    <p class="text-parchment-dim text-[1.0625rem] leading-relaxed max-w-xl">{{ c.alternatives.length }} apps that keep track of your family's assets and papers for the day they're needed. They differ most on where your data lives and who decides when your family sees it.</p>
   </div>
 </section>
 
@@ -51,7 +51,7 @@ eleventyComputed:
 
 <section class="bg-tint border-y border-hair py-20 px-6 md:px-8">
   <div class="max-w-3xl mx-auto">
-    <h2 class="font-bold tracking-tight text-[2.25rem] leading-[1.15] text-ink mb-12">The five, in short</h2>
+    <h2 class="font-bold tracking-tight text-[2.25rem] leading-[1.15] text-ink mb-12">Each one, in short</h2>
     <div class="grid grid-cols-1 gap-4">
       {% for a in c.alternatives %}
       <div class="bg-card border border-hair rounded-[20px] p-6">
@@ -79,7 +79,7 @@ eleventyComputed:
 </section>
 
 {% set faqs = [
-  { q: "Is there a " + c.name + " alternative that keeps data on my phone?", a: "Collator. Everything stays on your phone and nothing is uploaded to a Collator server. The others on this list store your data on their servers." },
+  { q: "Is there a " + c.name + " alternative that keeps data on my phone?", a: "Collator. Your vault stays on your phone, and there is no Collator server to upload it to. The others on this list store your data on their servers." },
   { q: "Do any of these replace a Will?", a: "No. A Will decides who inherits. These apps help your family find what it mentions." }
 ] %}
 <section class="bg-tint border-y border-hair py-16 px-6 md:px-8">
@@ -101,7 +101,7 @@ eleventyComputed:
 
 <section class="bg-canvas py-16 px-6 md:px-8">
   <div class="max-w-3xl mx-auto">
-    <p class="label-overline text-marigold-deep mb-4">Try Collator</p>
+    <p class="label-overline text-marigold-deep mb-4">Get Collator</p>
     {% include "partials/download-buttons.njk" %}
   </div>
 </section>

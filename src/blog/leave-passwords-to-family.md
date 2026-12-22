@@ -1,6 +1,6 @@
 ---
 title: "How to leave your passwords to your family, without handing over your phone"
-description: "What Apple's Legacy Contact, Google's Inactive Account Manager, Bitwarden and 1Password actually pass on, what they don't, and a five-step plan for Indian families."
+description: "What Apple's Legacy Contact, Google's Inactive Account Manager, Bitwarden and 1Password pass on to your family, what they leave out and a five-step plan."
 date: 2026-12-22
 faq:
   - q: "Does Apple's Legacy Contact get my passwords?"
@@ -15,7 +15,7 @@ faq:
 
 Most password tools don't pass your passwords on by default. Apple's Legacy Contact leaves out iCloud Keychain, Google hands over only the data you pick, and Bitwarden and 1Password each need something set up in advance. So for each important login, decide where it lives and how your family gets to it, and write that down next to the account it opens.
 
-## What the big four actually do
+## What Apple, Google, Bitwarden and 1Password hand over
 
 ### Apple: Legacy Contact
 You can name people who can request your iCloud data after your death. They need two things: the access key you give them, and your death certificate. But Apple's own page says they can't see "data stored in your iCloud Keychain (payment information, passwords, and passkeys)". Your photos and notes can reach your family. Your passwords won't. ([Apple Support](https://support.apple.com/en-us/102631))
@@ -27,7 +27,7 @@ You tell Google how long to wait, and after that period of inactivity it can sha
 A trusted contact can request access. If you don't refuse within the wait time you set (at least a day), they get in, either to view your vault, passwords included, or to take it over. It's a premium feature, including Families plans. ([Bitwarden Help](https://bitwarden.com/help/emergency-access/))
 
 ### 1Password: Emergency Kit
-It's a PDF with your sign-in address, email and Secret Key, plus a space to write your account password. Print it, fill it in, and keep it where your family will look. Without it, they can't sign in. ([1Password Support](https://support.1password.com/emergency-kit/))
+It's a PDF with your sign-in address, email and Secret Key, plus a space to write your account password. Print it, fill it in and keep it where your family will look. Without it, they can't sign in. ([1Password Support](https://support.1password.com/emergency-kit/))
 
 ## What Indian families need on top
 A password manager answers "what's the password?". The family's first question is usually "which accounts are there?".
@@ -35,16 +35,19 @@ A password manager answers "what's the password?". The family's first question i
 - **Which bank, which branch.** The net banking login is useful mostly because it tells your family the account exists.
 - **The PINs that aren't online.** The locker, the home safe, the phone and the Wi-Fi.
 - **Where each login lives.** Apple Passwords on your iPhone, Chrome on the laptop, the CA's office for the income tax login.
-- **The legal route.** Money and property pass through nominees, legal heirs and the Will, not through logging in. A login points the way; the bank's claim process does the rest.
+- **The legal route.** Money and property pass through nominees, legal heirs and the Will, not through logging in. A login only tells your family where to look. The money comes through the bank's claim process.
 
 ## A five-step plan
 1. **List the accounts that matter:** banks, demat, mutual funds, insurance, email, the phone itself. Ten to twenty is usual.
 2. **Next to each one, write where its login lives.** For example, "Apple Passwords on my iPhone", "1Password" or "with the CA".
-3. **Set up your provider's handover.** Add a Legacy Contact on Apple, a plan in Google's Inactive Account Manager, Emergency Access in Bitwarden, or print the 1Password Emergency Kit.
+3. **Set up your provider's handover.** Add a Legacy Contact on Apple, a plan in Google's Inactive Account Manager, Emergency Access in Bitwarden or print the 1Password Emergency Kit.
 4. **Keep the recovery key with your Will.** On paper, not in the phone it unlocks.
 5. **Tell one person where the list is.** That's all they need to know today.
 
 ## Where Collator fits
-In [Collator](/passwords/), each password sits on the record it opens: the net banking login on the bank account, the PIN on the locker. Every open asks for Face ID or a fingerprint, and the values clear from the screen and the clipboard after 30 seconds. If a login already lives in Apple Passwords or 1Password, mark it as kept there, with a hint, and Collator records where to look without holding the secret. A recovery key you keep with your Will opens the passwords on a new phone.
+In [Collator](/passwords/), each password sits on the record it opens, such as the net banking login on the bank account or the PIN on the locker.
 
-Everything stays on your phone: no account, and no server of ours. You hand it over yourself, either the phone or one exported file for your executor.
+<img src="/assets/screens/passwords_detail_hidden.webp" alt="An EPFO login in Collator with the password hidden and where two-step codes come from" width="603" height="1311" loading="lazy" class="w-full max-w-[260px] h-auto rounded-[28px] border border-hair my-8">
+ Every open asks for Face ID or a fingerprint, and the values clear from the screen and the clipboard after 30 seconds. If a login already lives in Apple Passwords or 1Password, mark it as kept there, with a hint, and Collator records where to look without holding the secret. A recovery key you keep with your Will opens the passwords on a new phone.
+
+Everything stays on your phone. There's no account and no Collator server. You hand it over yourself, as the phone or one exported file for your executor.

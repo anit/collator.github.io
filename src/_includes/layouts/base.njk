@@ -6,17 +6,23 @@
   <title>{{ title }}</title>
   <meta name="description" content="{{ description }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% if not noindex %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
+  <meta name="apple-itunes-app" content="app-id=6791439666">
+  <link rel="alternate" type="application/atom+xml" title="Collator blog" href="{{ site.url }}/feed.xml">
   <meta name="theme-color" content="#F3EEE3">
   <meta property="og:title"       content="{{ ogTitle or title }}">
   <meta property="og:description" content="{{ ogDescription or description }}">
-  <meta property="og:type"        content="website">
+  <meta property="og:type"        content="{{ ogType or 'website' }}">
+  {% if ogType == 'article' %}<meta property="article:published_time" content="{{ page.date | isoDate }}">
+  {% if updated %}<meta property="article:modified_time" content="{{ updated | isoDate }}">{% endif %}{% endif %}
   <meta property="og:url"         content="{{ ogUrl }}">
   <meta property="og:site_name"   content="Collator">
-  <meta property="og:image"       content="https://collator.app/assets/og-image.png">
+  <meta property="og:image"       content="{{ site.url }}{{ ogImage or '/assets/og-image.png' }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt"   content="Collator logo">
   <meta name="twitter:card"       content="summary_large_image">
+  <meta name="twitter:site"       content="@CollatorApp">
 
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -50,21 +56,35 @@
         "@type": "MobileApplication",
         "@id": "{{ site.url }}/#app",
         "name": "Collator",
-        "alternateName": ["Collator – Family Vault", "Collator family vault app"],
-        "description": "A private family vault for Indian families in India and abroad. Documents, assets, passwords, nominees, people and where every original is kept, across India and 18 other countries, on your phone. No account, and no Collator server.",
+        "alternateName": ["Collator Family Vault", "Collator family vault app"],
+        "description": "A private family vault for Indian families in India and abroad. Documents, assets, passwords, nominees, people and where every original is kept, across India and 18 other countries. It stays on your phone, with no account and no Collator server.",
         "softwareVersion": "3.1",
-        "featureList": ["Documents and IDs", "Assets and net worth in 56 currencies", "Passwords, PINs and recovery phrases behind Face ID", "Nominees, legal heirs and the Will", "Where every original paper is kept", "Renewal reminders", "18 countries beyond India", "Official-source guides"],
+        "featureList": ["Documents and IDs", "Assets and net worth in 56 currencies", "Passwords, PINs and recovery phrases behind Face ID", "Owners, legal heirs and the Will", "Where every original paper is kept", "Renewal reminders", "18 countries beyond India", "Official-source guides"],
         "url": "{{ site.url }}",
         "image": "{{ site.url }}/assets/og-image.png",
         "operatingSystem": "iOS, Android",
         "applicationCategory": "UtilitiesApplication",
         "publisher": { "@id": "{{ site.url }}/#org" },
-        "offers": { "@type": "Offer", "name": "Collator Lifetime (one-time purchase)", "price": "{{ site.price }}", "priceCurrency": "INR" },
+        "offers": [
+          { "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "999", "priceCurrency": "INR", "eligibleRegion": "IN", "url": "{{ site.url }}/pricing/" },
+          { "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "29.99", "priceCurrency": "USD", "eligibleRegion": "US", "url": "{{ site.url }}/pricing/" },
+          { "@type": "Offer", "name": "Collator Lifetime, one-time purchase", "price": "79.99", "priceCurrency": "AED", "eligibleRegion": "AE", "url": "{{ site.url }}/pricing/" }
+        ],
         "sameAs": ["{{ site.stores.appStore }}", "{{ site.stores.googlePlay }}"]
       }
     ]
   }
   </script>
+  {% if page.url != "/" %}
+  {% set parts = page.url.split("/") %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Collator","item":"{{ site.url }}/"}
+    {% if parts[1] == "blog" and parts[2] %},{"@type":"ListItem","position":2,"name":"Blog","item":"{{ site.url }}/blog/"}{% elif parts[1] == "compare" and parts[2] %},{"@type":"ListItem","position":2,"name":"Compare","item":"{{ site.url }}/compare/"}{% endif %}
+    ,{"@type":"ListItem","position":{% if (parts[1] == "blog" or parts[1] == "compare") and parts[2] %}3{% else %}2{% endif %},"name":{{ (crumb or ogTitle or title) | dump | safe }},"item":"{{ site.url }}{{ page.url }}"}
+  ]}
+  </script>
+  {% endif %}
   {% if site.umamiWebsiteId %}
   <script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.umamiWebsiteId }}" data-domains="collator.app"></script>
   {% endif %}

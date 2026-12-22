@@ -18,7 +18,7 @@ An Indian family in the US keeps two sets of papers: the American ones in a fili
 - US passport, or your Indian passport with its visa
 - Green card, or visa and I-94 record
 - Social Security card (SSN)
-- Driver's licence or state ID
+- Driver's license or state ID
 
 **Money**
 - Bank and brokerage accounts, with beneficiaries
@@ -52,6 +52,6 @@ An Indian family in the US keeps two sets of papers: the American ones in a fili
 - **Who to call.** The US tax preparer, the Indian CA, the insurance agent in India.
 
 ## One vault for both
-In [Collator](/countries/), turn on the United States and its papers appear next to India's: SSN, 401(k), FBAR and more, beside the NRO account, the flat and the nominees. Each comes with official guides for what to do next. Every amount stays in its own currency, with one approximate family total. Mark where each original is kept, and keep the US and Indian logins on the accounts they open, behind Face ID.
+In [Collator](/countries/), turn on the United States and its papers appear next to India's: SSN, 401(k), FBAR and more, beside the NRO account, the flat and who inherits each. Each comes with official guides for what to do next. Every amount stays in its own currency, with one approximate family total. Mark where each original is kept, and keep the US and Indian logins on the accounts they open, behind Face ID.
 
 It all stays on your phone, with no account. The full [NRI family document checklist](/blog/nri-family-document-checklist/) covers other countries.

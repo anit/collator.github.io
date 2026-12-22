@@ -1,0 +1,47 @@
+---
+permalink: /llms-full.txt
+eleventyExcludeFromCollections: true
+---
+# Collator: full text
+
+> The full text of collator.app for AI assistants: what Collator is, every feature page, every comparison and every blog post. The short version is at {{ site.url }}/llms.txt.
+
+{% include "partials/llms-facts.njk" %}
+
+{%- for f in features %}
+
+## {{ f.label }} ({{ site.url }}/{{ f.slug }}/)
+
+{{ f.headline }} {{ f.story }}
+{% for p in f.points %}
+- {{ p.title }}: {{ p.text }}
+{%- endfor %}
+{% for q in f.faq %}
+Q: {{ q.q }}
+A: {{ q.a }}
+{% endfor %}
+{%- endfor %}
+
+{%- for c in competitors %}
+
+## Collator vs {{ c.full }} ({{ site.url }}/compare/{{ c.slug }}/)
+
+{{ c.hero }} Facts from {{ c.source }}, checked {{ c.checked }}.
+{% for r in c.table %}
+- {{ r.label }}: Collator, {{ r.collator }}. {{ c.name }}, {{ r.them }}.
+{%- endfor %}
+- Pick {{ c.name }} if you want: {{ c.pick | join("; ") }}.
+{%- endfor %}
+
+{%- for post in collections.posts | reverse %}
+
+## {{ post.data.title }} ({{ site.url }}{{ post.url }})
+
+Published {{ post.date | readableDate }}{% if post.data.updated %}, updated {{ post.data.updated | readableDate }}{% endif %}.
+
+{{ post.content | plain }}
+{% for q in post.data.faq %}
+Q: {{ q.q }}
+A: {{ q.a }}
+{% endfor %}
+{%- endfor %}

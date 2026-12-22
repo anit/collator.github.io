@@ -4,7 +4,7 @@ description: "For NRIs in the UK: the British papers (NI number, eVisa, ISA, pen
 date: 2026-12-22
 faq:
   - q: "Do UK residents pay tax on Indian income?"
-    a: "UK residents are generally taxed on worldwide income, and the remittance basis for non-doms ended in April 2025. The India–UK tax treaty can prevent double tax. Check with a UK tax adviser and an Indian CA."
+    a: "UK residents are generally taxed on worldwide income, and the remittance basis for non-doms ended in April 2025. The India-UK tax treaty can prevent double tax. Check with a UK tax adviser and an Indian CA."
   - q: "Does a UK Will cover my flat in India?"
     a: "Not reliably. Indian property usually follows Indian succession rules, so many families keep a separate Indian Will. Ask a lawyer in each country."
   - q: "What replaced the BRP card?"
@@ -50,6 +50,6 @@ An Indian family in the UK keeps papers in two places: the British ones at home 
 - **Who to call.** The UK accountant, the Indian CA, the relationship manager at the Indian bank.
 
 ## One vault for both
-In [Collator](/countries/), turn on the United Kingdom and its papers appear next to India's: NI number and ISA among them, beside the NRO account, the flat and the nominees. Each comes with official guides. Amounts stay in pounds and rupees, with one approximate family total, and each document records where its original is kept.
+In [Collator](/countries/), turn on the United Kingdom and its papers appear next to India's: NI number and ISA among them, beside the NRO account, the flat and who inherits each. Each comes with official guides. Amounts stay in pounds and rupees, with one approximate family total, and each document records where its original is kept.
 
 Everything stays on your phone. There's no account. For other countries, see the [NRI family document checklist](/blog/nri-family-document-checklist/).

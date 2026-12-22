@@ -24,6 +24,18 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('readableDate', (d) =>
     new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }));
 
+  eleventyConfig.addFilter('plain', (html) => String(html)
+    .replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, '')
+    .replace(/<\/(p|h[1-6]|li|tr|table|ul|ol|blockquote)>/g, '\n')
+    .replace(/<br\s*\/?>/g, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&rarr;/g, '')
+    .replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n\n').trim());
+
+  eleventyConfig.addFilter('absolute', (html) => String(html).replace(/(href|src)="\//g, '$1="https://collator.app/'));
+
+  eleventyConfig.addFilter('isoDate', (d) => new Date(d).toISOString());
+
   eleventyConfig.addPassthroughCopy('favicon.ico');
   eleventyConfig.addPassthroughCopy('favicon.svg');
   eleventyConfig.addPassthroughCopy('apple-touch-icon.png');
@@ -34,6 +46,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy('CNAME');
   eleventyConfig.addPassthroughCopy('.nojekyll');
   eleventyConfig.addPassthroughCopy('src/assets');
+  eleventyConfig.addPassthroughCopy({ 'src/indexnow': '/' });
 
   return {
     dir: {

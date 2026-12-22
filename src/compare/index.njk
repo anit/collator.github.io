@@ -1,0 +1,37 @@
+---
+layout: layouts/base.njk
+title: "Collator compared with Soult, DigiLocker, Everplans and Trustworthy"
+description: "How Collator compares with the family vault apps Indian families use, in India and abroad: where your data lives, how your family gets it and what it costs."
+ogUrl: "https://collator.app/compare/"
+permalink: "/compare/"
+ctaHref: "#download"
+hideCaption: true
+crumb: "Compare"
+---
+<section class="bg-night pt-14">
+  <div class="max-w-3xl mx-auto px-6 md:px-8 pt-16 pb-16">
+    <p class="label-overline text-marigold mb-4">Compare</p>
+    <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.75rem] mb-6">Collator, compared</h1>
+    <p class="text-parchment-dim text-[1.0625rem] leading-relaxed max-w-xl">Every comparison uses the other company's own pages, with the date we checked them. Where they're the better pick, we say so.</p>
+  </div>
+</section>
+
+<section class="bg-canvas py-20 px-6 md:px-8">
+  <div class="max-w-3xl mx-auto grid grid-cols-1 gap-4">
+    {% for c in competitors %}
+    <div class="bg-card border border-hair rounded-[20px] p-6">
+      <h2 class="font-semibold text-[1.125rem] text-ink mb-2"><a href="/compare/{{ c.slug }}/" class="hover:text-marigold-deep">Collator vs {{ c.name }}</a></h2>
+      <p class="text-dim text-[.9375rem] leading-relaxed mb-3">{{ c.hero }}</p>
+      <p class="text-[.9375rem]"><a href="/compare/{{ c.slug }}-alternatives/" class="text-marigold-deep underline-offset-4 hover:underline">{{ c.name }} alternatives {{ c.altFor }}</a></p>
+    </div>
+    {% endfor %}
+    <div class="bg-card border border-hair rounded-[20px] p-6">
+      <h2 class="font-semibold text-[1.125rem] text-ink mb-2"><a href="/blog/leave-passwords-to-family/" class="hover:text-marigold-deep">Apple, Google, 1Password and Bitwarden</a></h2>
+      <p class="text-dim text-[.9375rem] leading-relaxed">What each one hands to your family after a death, what it leaves out and where Collator fits next to them.</p>
+    </div>
+    <div class="bg-card border border-hair rounded-[20px] p-6">
+      <h2 class="font-semibold text-[1.125rem] text-ink mb-2"><a href="/blog/best-family-document-apps-india/" class="hover:text-marigold-deep">Best family document apps for Indian families</a></h2>
+      <p class="text-dim text-[.9375rem] leading-relaxed">All of them in one table, with how to choose.</p>
+    </div>
+  </div>
+</section>

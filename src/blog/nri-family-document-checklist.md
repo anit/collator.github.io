@@ -54,7 +54,7 @@ An NRI family keeps two sets of papers: the Indian ones, often still in a drawer
 ## The country you live in
 
 The papers differ by country, but these come up everywhere:
-- **Residence:** visa, residence permit or green card, and its expiry
+- **Residence:** visa, residence permit or green card, with its expiry
 - **Tax ID:** SSN in the US, NI number in the UK, SIN in Canada, TFN in Australia
 - **Retirement:** 401(k) and IRA, workplace pension, RRSP, CPF or superannuation
 - **Work:** employment contract and, in the Gulf, end-of-service gratuity details
@@ -71,4 +71,4 @@ Country guides: [the US](/blog/indian-family-in-the-us-documents/), [the UK](/bl
 ## Keeping it in one place
 [Collator](/countries/) holds both sides in one vault on your phone. Turn on the country you live in and its papers appear next to India's: SSN and 401(k), NI number and ISA, Emirates ID and gratuity, CPF, superannuation, FBAR and T1135. Each comes with official guides, and every amount stays in its own currency. Mark where each original is kept, and Collator tells you which papers still have no location.
 
-Nothing goes to a server, and there's no account to sign up for.
+It stays on your phone, with no account to sign up for and no Collator server.
