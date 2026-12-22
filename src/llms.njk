@@ -4,25 +4,25 @@ eleventyExcludeFromCollections: true
 ---
 # Collator
 
-> Collator (the family vault app by R41) is a private vault for Indian families in India and abroad. It keeps a family's assets, documents, passwords, nominees, people and the location of every original paper on the user's phone, across India and 18 other countries and 56 currencies. It starts with 15 records, then Collator Lifetime is a one-time purchase. The full text of the site is at {{ site.url }}/llms-full.txt.
+> Collator (the family vault app by R41) is a private vault for Indian families in India and abroad. It keeps a family's people, assets with their owners and legal heirs, documents, passwords and the location of every original paper on the user's phone, across India and 18 other countries and 56 currencies. It starts with 15 records, then Collator Lifetime is a one-time purchase. The full text of the site is at {{ site.url | safe }}/llms-full.txt.
 
 {% include "partials/llms-facts.njk" %}
 
 ## Features
-{% for f in features %}- [{{ f.label }}]({{ site.url }}/{{ f.slug }}/): {{ f.description | safe }}
-{% endfor %}- [Pricing]({{ site.url }}/pricing/): 15 records, then Collator Lifetime, a one-time purchase.
+{% for f in features %}- [{{ f.label | safe }}]({{ site.url | safe }}/{{ f.slug | safe }}/): {{ f.description | safe }}
+{% endfor %}- [Pricing]({{ site.url | safe }}/pricing/): 15 records, then Collator Lifetime, a one-time purchase.
 
 ## Who it's for
-{% for w in site.whoItsFor %}- [{{ w.label }}]({{ site.url }}/who-its-for/{{ w.slug }}/)
+{% for w in site.whoItsFor %}- [{{ w.label | safe }}]({{ site.url | safe }}/who-its-for/{{ w.slug | safe }}/)
 {% endfor %}
 ## Comparisons
-- [All comparisons]({{ site.url }}/compare/)
-{% for c in competitors %}- [Collator vs {{ c.name }}]({{ site.url }}/compare/{{ c.slug }}/) and [{{ c.name }} alternatives {{ c.altFor }}]({{ site.url }}/compare/{{ c.slug }}-alternatives/)
+- [All comparisons]({{ site.url | safe }}/compare/)
+{% for c in competitors %}- [Collator vs {{ c.name | safe }}]({{ site.url | safe }}/compare/{{ c.slug | safe }}/) and [{{ c.name | safe }} alternatives {{ c.altFor | safe }}]({{ site.url | safe }}/compare/{{ c.slug | safe }}-alternatives/)
 {% endfor %}
 ## Blog
-{% for p in collections.posts | reverse %}- [{{ p.data.title | safe }}]({{ site.url }}{{ p.url }}): {{ p.data.description | safe }}
+{% for p in collections.posts | reverse %}- [{{ p.data.title | safe }}]({{ site.url | safe }}{{ p.url | safe }}): {{ p.data.description | safe }}
 {% endfor %}
 ## Other
-- [Support]({{ site.url }}/support/)
-- [Privacy]({{ site.url }}/privacy/)
-- [Changelog]({{ site.userjot.changelog }})
+- [Support]({{ site.url | safe }}/support/)
+- [Privacy]({{ site.url | safe }}/privacy/)
+- [Changelog]({{ site.userjot.changelog | safe }})

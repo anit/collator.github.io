@@ -1,10 +1,8 @@
 ---
 layout: layouts/base.njk
 title: "Support | Collator"
-description: "Get help with Collator: contact us directly, or suggest a feature."
+description: "Get help with Collator: email us, report a bug or suggest a feature. Restore a purchase, move to a new phone and open your passwords there."
 ogTitle: "Support | Collator"
-ogDescription: "Get help with Collator: contact us directly, or suggest a feature."
-ogUrl: "https://collator.app/support"
 ctaHref: "/#download"
 activePage: "support"
 permalink: "/support/"
@@ -27,7 +25,7 @@ permalink: "/support/"
         {% icon "mail", "w-[18px] h-[18px]" %}
       </div>
       <h3 class="font-semibold text-[.9375rem] text-ink mb-2">Email us</h3>
-      <p class="text-muted text-[.8125rem] leading-relaxed mb-4">For anything else, including account or purchase issues. We aim to reply within 24 hours.</p>
+      <p class="text-muted text-[.8125rem] leading-relaxed mb-4">For purchases, backups or anything else. Quote the installation ID from Settings, About. We aim to reply within 24 hours.</p>
       <a href="mailto:{{ site.contactEmail }}" class="text-marigold-deep underline-offset-4 hover:underline text-[.9375rem] font-medium">{{ site.contactEmail }}</a>
     </div>
 
@@ -39,6 +37,32 @@ permalink: "/support/"
       <p class="text-muted text-[.8125rem] leading-relaxed mb-4">Tell us what's missing, vote on ideas or see what's coming next.</p>
       <a href="{{ site.userjot.feedback }}" target="_blank" rel="noopener" class="text-marigold-deep underline-offset-4 hover:underline text-[.9375rem] font-medium">collator.userjot.com</a>
     </div>
-
+    <div class="bg-card border border-hair rounded-[20px] p-6">
+      <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
+        {% icon "bug", "w-[18px] h-[18px]" %}
+      </div>
+      <h3 class="font-semibold text-[.9375rem] text-ink mb-2">Report a bug</h3>
+      <p class="text-muted text-[.8125rem] leading-relaxed mb-4">Say what you tapped, what you expected and what happened, with your phone model.</p>
+      <a href="https://collator.userjot.com/board/bugs" target="_blank" rel="noopener" class="text-marigold-deep underline-offset-4 hover:underline text-[.9375rem] font-medium">Bug reports</a>
+    </div>
+    <div class="bg-card border border-hair rounded-[20px] p-6">
+      <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
+        {% icon "map", "w-[18px] h-[18px]" %}
+      </div>
+      <h3 class="font-semibold text-[.9375rem] text-ink mb-2">What's new and next</h3>
+      <p class="text-muted text-[.8125rem] leading-relaxed mb-4">Every release, and what we're building.</p>
+      <a href="{{ site.userjot.changelog }}" target="_blank" rel="noopener" class="text-marigold-deep underline-offset-4 hover:underline text-[.9375rem] font-medium">Changelog</a> <span class="text-muted">·</span> <a href="{{ site.userjot.roadmap }}" target="_blank" rel="noopener" class="text-marigold-deep underline-offset-4 hover:underline text-[.9375rem] font-medium">Roadmap</a>
+    </div>
+  </div>
+  <div class="max-w-[640px] mx-auto">
+    <h2 class="font-bold tracking-tight text-[1.75rem] leading-[1.15] mb-6 mt-8 text-ink">Common questions</h2>
+    {% set faqs = [
+      { q: "How do I restore my purchase on a new phone?", a: "Open Settings in the app and tap Restore purchases, signed in with the Apple ID or Google account you bought Collator Lifetime with." },
+      { q: "How do I move my vault to a new phone?", a: "On the old phone, open Settings, Vault & backup. On iPhone, tap Back up now to save it to your iCloud. On either phone, Export vault makes one .zip. On the new phone, restore from that backup. Restoring replaces whatever is in the new vault." },
+      { q: "My passwords say locked on the new phone.", a: "Tap the locked row on Home and enter your recovery key, the 6 groups of 4 you wrote down. We can't see or reset the key. Without it, Collator clears the locked passwords and keeps their labels, so you can fill them in again." },
+      { q: "Can you see my vault to help me?", a: "No. There's no account and no Collator server, so we never see your data. Describe the problem, or send a screenshot with anything private covered." },
+      { q: "How do I delete everything?", a: "Open Settings, Vault & backup, Erase all data and type ERASE. Copies in your own iCloud backup, Google backup or exported files stay until you delete them there." }
+    ] %}
+    {% include "partials/faq.njk" %}
   </div>
 </section>

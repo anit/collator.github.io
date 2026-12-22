@@ -1,5 +1,5 @@
 ---
-title: "Best family document apps for Indian families (2026), by a competitor"
+title: "Best family document apps for Indian families in 2026"
 description: "DigiLocker, Collator, Soult, Everplans, Trustworthy and a cloud folder, compared on where your data lives, how your family gets it and what it costs."
 date: 2026-12-22
 faq:
@@ -8,7 +8,7 @@ faq:
   - q: "Is DigiLocker enough for family documents?"
     a: "No. DigiLocker holds documents issued or fetched from official sources. It doesn't hold your full list of assets, policies, nominees, property papers or where each original is kept."
   - q: "Which family vault apps work for NRIs?"
-    a: "Collator covers India and 18 other countries, including the US, UK, UAE, Canada, Singapore and Australia, with each country's own papers and amounts in 56 currencies. Everplans and Trustworthy are good for US paperwork but don't cover Indian nominees or Indian documents."
+    a: "Collator covers India and 18 other countries, including the US, UK, UAE, Canada, Singapore and Australia, with each country's own papers and amounts in 56 currencies. Everplans and Trustworthy are good for US paperwork but don't cover Indian legal heirs or Indian document types."
 ---
 
 *I build Collator, one of the apps below. Facts about the others come from their own websites, checked on 22 December 2026. Where another app is the better pick, I say so.*
@@ -18,7 +18,7 @@ Use **DigiLocker** for official copies, whatever else you pick. Then choose a fa
 ## At a glance
 | App | Where your data lives | How your family gets it | Price |
 |---|---|---|---|
-| Collator | Your phone | Your phone, or one exported file | 15 records, then a one-time purchase |
+| Collator | Your phone, plus your own iCloud or Google backup if you make one | Your phone, or one exported file | 15 records, then a one-time purchase |
 | DigiLocker | Government servers | Nominee alerted from death records | No charge |
 | Soult | Its servers in Mumbai | Executor claim, approved by Soult staff | ₹2,360 to ₹7,080 a year |
 | Everplans | Its servers | Deputies you choose | $99.99 a year for Premium |
@@ -27,8 +27,8 @@ Use **DigiLocker** for official copies, whatever else you pick. Then choose a fa
 
 ## Collator
 A vault on your phone for assets, documents, passwords, legal heirs, people and where every original paper is kept. Version 3.1 adds passwords, 18 countries beyond India and 56 currencies. There's no account and no Collator server.
-- **Best for:** families who want control, NRI families with papers in two countries, and anyone who doesn't want a yearly bill.
-- **Not for you if:** you want executors to log in on their own phones, or you need an Indian language. It's English only.
+- **Best for:** families who want control, NRI families with papers in two countries and anyone who doesn't want a yearly bill.
+- **Not for you if:** you want executors to log in on their own phones, you want your spouse to see the same vault on another phone, or you need an Indian language. Collator has no sharing or syncing, and it's English only.
 - [Passwords](/passwords/), [countries](/countries/), [pricing](/pricing/).
 
 ## DigiLocker
@@ -54,7 +54,7 @@ A US family vault for documents, accounts and estate papers. Collaborators get L
 ## A folder in Google Drive or iCloud
 Scans in folders are quick to share.
 - **Good for:** copies you need to send in a hurry.
-- **What it misses:** expiry reminders, nominees and heirs, who owns what and where the originals are. Anyone with your login sees everything.
+- **What it misses:** expiry reminders, legal heirs, who owns what and where the originals are. Anyone with your login sees everything.
 
 ## How to choose
 1. **Who should hold your data?** A company's servers, or your phone?

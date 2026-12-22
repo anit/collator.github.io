@@ -2,9 +2,7 @@
 layout: layouts/base.njk
 title: "Collator for new families: start organised, from day one"
 description: "New names on the lease, new accounts, a new baby. Collator keeps both partners' papers, accounts and people in one private vault on your phone."
-ogTitle: "Collator for New Families"
-ogDescription: "One shared, private picture of your documents, assets, policies and people, from day one."
-ogUrl: "https://collator.app/who-its-for/new-families"
+ogTitle: "Collator for new families"
 ctaHref: "#download"
 section: "who-its-for"
 activePage: "new-families"
@@ -58,7 +56,7 @@ permalink: "/who-its-for/new-families/"
           {% icon "clock", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[1rem] text-ink mb-2">No will, "for now"</h3>
-        <p class="text-muted text-[.875rem] leading-relaxed">Most couples plan to write a will eventually. Eventually rarely arrives on its own.</p>
+        <p class="text-muted text-[.875rem] leading-relaxed">A will is easy to put off while nothing feels urgent.</p>
       </div>
 
     </div>
@@ -77,7 +75,7 @@ permalink: "/who-its-for/new-families/"
       </div>
 
       <div class="bg-card border border-hair rounded-[20px] p-6">
-        <h3 class="font-semibold text-[1rem] text-ink mb-2">A nudge to update nominees</h3>
+        <h3 class="font-semibold text-[1rem] text-ink mb-2">See which assets have no heir</h3>
         <p class="text-muted text-[.875rem] leading-relaxed">Collator's succession view lists every asset with no legal heir, so you know which account to sort out first.</p>
       </div>
 
@@ -102,49 +100,13 @@ permalink: "/who-its-for/new-families/"
   <div class="max-w-[640px] mx-auto">
     <h2 class="font-bold tracking-tight text-[2.25rem] leading-[1.15] mb-8 text-ink">Questions families ask</h2>
 
-    <div class="divide-y divide-hair">
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">We're just starting out, isn't this overkill?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          No. The earlier you start, the less there is to untangle later. Add as little or as much as you like. There's no setup to finish before it's useful.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">Can we both use it, or just one of us?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          Either. Many couples set it up together on one device, or each keep their own and combine the picture during a conversation.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">Do we need a will already?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          No. Collator helps you record what exists today. If you don't have a will yet, having everything organised makes it much easier to see what one would need to cover, when you're ready.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">Is any of this shared with you, or with anyone else?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          No. Everything stays on the device it's entered on, and in your own backup if you enable one. Read more on our <a href="/privacy" class="text-marigold-deep underline-offset-4 hover:underline">privacy page</a>.
-        </p>
-      </details>
-
-    </div>
+    {% set faqs = [
+      { q: "We're just starting out, isn't this overkill?", a: "No. The earlier you start, the less there is to untangle later. Add as little or as much as you like. There's no setup to finish before it's useful." },
+      { q: "Can we both use it, or just one of us?", a: "Either. There's no sharing or syncing, so a vault lives on one phone. Keep one vault for the family, or each keep your own. To hand over a copy, export the vault as one file." },
+      { q: "Do we need a will already?", a: "No. Collator helps you record what exists today. If you don't have a will yet, having everything organised makes it much easier to see what one would need to cover, when you're ready." },
+      { q: "Is any of this shared with you, or with anyone else?", a: "No. Everything stays on the device it's entered on, and in your own backup or exported file if you make one. Read more on our <a href=\"/privacy/\" class=\"text-marigold-deep underline-offset-4 hover:underline\">privacy page</a>." }
+    ] %}
+    {% include "partials/faq.njk" %}
   </div>
 </section>
 
@@ -153,8 +115,8 @@ permalink: "/who-its-for/new-families/"
   <div class="max-w-6xl mx-auto">
     <p class="label-overline text-marigold-deep mb-4">Also see</p>
     <div class="flex flex-wrap gap-3">
-      <a href="/who-its-for/nri-families" class="inline-flex items-center gap-2 px-5 py-3 bg-card border border-hair rounded-[20px] text-ink text-[.9375rem] font-medium hover:border-marigold-deep transition-colors">For NRI families &rarr;</a>
-      <a href="/who-its-for/your-parents" class="inline-flex items-center gap-2 px-5 py-3 bg-card border border-hair rounded-[20px] text-ink text-[.9375rem] font-medium hover:border-marigold-deep transition-colors">For your parents &rarr;</a>
+      <a href="/who-its-for/nri-families/" class="inline-flex items-center gap-2 px-5 py-3 bg-card border border-hair rounded-[20px] text-ink text-[.9375rem] font-medium hover:border-marigold-deep transition-colors">For NRI families &rarr;</a>
+      <a href="/who-its-for/your-parents/" class="inline-flex items-center gap-2 px-5 py-3 bg-card border border-hair rounded-[20px] text-ink text-[.9375rem] font-medium hover:border-marigold-deep transition-colors">For your parents &rarr;</a>
     </div>
   </div>
 </section>

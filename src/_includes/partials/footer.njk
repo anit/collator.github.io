@@ -5,7 +5,7 @@
       <p class="text-parchment-dim text-sm leading-snug mb-3">Your family's assets, papers and passwords, on your phone.</p>
       <p class="text-parchment-dim text-sm mb-4">Made by R41</p>
       <a href="{{ site.productHunt.href }}" target="_blank" rel="noopener" data-umami-event="Product Hunt badge click"><img src="{{ site.productHunt.badge }}" alt="Collator on Product Hunt" width="250" height="54" loading="lazy"></a>
-      <a href="https://fazier.com" target="_blank" rel="noopener" class="inline-block mt-3"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=dark" alt="Launched on Fazier" width="120" loading="lazy"></a>
+      <a href="https://fazier.com/launches/collator" target="_blank" rel="noopener" class="inline-block mt-3"><img src="https://fazier.com/api/v1/public/badges/launch_badges.svg?badge_type=launched&theme=dark" alt="Launched on Fazier" width="120" loading="lazy"></a>
     </div>
     <div>
       <p class="text-parchment text-sm font-semibold mb-3">Features</p>
@@ -16,10 +16,16 @@
       </ul>
     </div>
     <div>
-      <p class="text-parchment text-sm font-semibold mb-3">Legal</p>
+      <p class="text-parchment text-sm font-semibold mb-3">Who it's for</p>
       <ul class="space-y-2">
-        <li><a href="/privacy" class="{% if activePage == 'privacy' %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">Privacy policy</a></li>
-        <li><a href="/terms" class="{% if activePage == 'terms' %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">Terms of service</a></li>
+        {% for w in site.whoItsFor %}
+        <li><a href="/who-its-for/{{ w.slug }}/" class="{% if activePage == w.slug %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">{{ w.label }}</a></li>
+        {% endfor %}
+      </ul>
+      <p class="text-parchment text-sm font-semibold mt-8 mb-3">Legal</p>
+      <ul class="space-y-2">
+        <li><a href="/privacy/" class="{% if activePage == 'privacy' %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">Privacy policy</a></li>
+        <li><a href="/terms/" class="{% if activePage == 'terms' %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">Terms of service</a></li>
       </ul>
     </div>
     <div>
@@ -29,7 +35,7 @@
         <li><a href="/blog/collator-3-1/" class="text-parchment-dim text-sm hover:text-parchment transition-colors">What's new in 3.1</a></li>
         <li><a href="/blog/" class="text-parchment-dim text-sm hover:text-parchment transition-colors">Blog</a></li>
         <li><a href="/compare/" class="text-parchment-dim text-sm hover:text-parchment transition-colors">Compare</a></li>
-        <li><a href="/support" class="{% if activePage == 'support' %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">Support</a></li>
+        <li><a href="/support/" class="{% if activePage == 'support' %}text-parchment{% else %}text-parchment-dim hover:text-parchment{% endif %} text-sm transition-colors">Support</a></li>
         <li><a href="{{ site.userjot.feedback }}" target="_blank" rel="noopener" class="text-parchment-dim text-sm hover:text-parchment transition-colors">Feedback</a></li>
         <li><a href="{{ site.userjot.roadmap }}" target="_blank" rel="noopener" class="text-parchment-dim text-sm hover:text-parchment transition-colors">Roadmap</a></li>
         <li><a href="{{ site.userjot.changelog }}" target="_blank" rel="noopener" class="text-parchment-dim text-sm hover:text-parchment transition-colors">Changelog</a></li>

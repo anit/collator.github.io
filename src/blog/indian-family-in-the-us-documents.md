@@ -1,6 +1,6 @@
 ---
 title: "Indian family in the US: the documents to keep in one place"
-description: "For NRIs and Indian Americans: the US papers (SSN, green card, 401(k), FBAR) and the Indian ones (NRO, PAN, property, nominees) a family needs to find, in one list."
+description: "For NRIs and Indian Americans: the US papers (SSN, green card, 401(k), FBAR) and the Indian ones (NRO, PAN, property) a family needs to find, in one list."
 date: 2026-12-22
 faq:
   - q: "Do NRIs in the US have to report Indian bank accounts?"
@@ -9,9 +9,10 @@ faq:
     a: "Many families do, because Indian property usually follows Indian succession rules. Ask an estate lawyer in each country."
   - q: "What is an OCI card used for?"
     a: "It's a lifelong visa for former Indian citizens and people of Indian origin. You'll need it, with your foreign passport, for long stays in India and for some property and bank paperwork."
+related: ["indian-family-in-the-uk-documents", "indian-family-in-the-uae-documents", "everplans-trustworthy-goodtrust-indian-families"]
 ---
 
-An Indian family in the US keeps two sets of papers: the American ones in a filing cabinet in New Jersey or Texas, and the Indian ones in a drawer at your parents' home. If something happens, your spouse needs both. Here's the list.
+An Indian family in the US keeps two sets of papers. The American ones are in a filing cabinet in New Jersey or Texas, and the Indian ones are in a drawer at your parents' home. If something happens, your spouse needs both. Here's the list.
 
 ## The US side
 **Identity and status**
@@ -52,6 +53,6 @@ An Indian family in the US keeps two sets of papers: the American ones in a fili
 - **Who to call.** The US tax preparer, the Indian CA, the insurance agent in India.
 
 ## One vault for both
-In [Collator](/countries/), turn on the United States and its papers appear next to India's: SSN, 401(k), FBAR and more, beside the NRO account, the flat and who inherits each. Each comes with official guides for what to do next. Every amount stays in its own currency, with one approximate family total. Mark where each original is kept, and keep the US and Indian logins on the accounts they open, behind Face ID.
+In [Collator](/countries/), turn on the United States and its papers appear next to India's: SSN, 401(k), FBAR and more, beside the NRO account, the flat and who inherits each. Each comes with official guides for what to do next. Every amount stays in its own currency, with one approximate family total. Mark [where each original is kept](/originals/), and keep the US and Indian logins [on the accounts they open](/passwords/), behind Face ID or a fingerprint. Weighing US apps instead? See [Everplans, Trustworthy and GoodTrust for Indian families](/blog/everplans-trustworthy-goodtrust-indian-families/).
 
 It all stays on your phone, with no account. The full [NRI family document checklist](/blog/nri-family-document-checklist/) covers other countries.

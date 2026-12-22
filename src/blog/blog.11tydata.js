@@ -7,6 +7,5 @@ module.exports = {
   ogType: 'article',
   eleventyComputed: {
     permalink: (d) => `/blog/${d.page.fileSlug}/`,
-    ogUrl: (d) => `https://collator.app/blog/${d.page.fileSlug}/`,
   },
 };

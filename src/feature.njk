@@ -11,32 +11,31 @@ ctaHref: "#download"
 eleventyComputed:
   title: "{{ f.title | safe }}"
   description: "{{ f.description | safe }}"
-  ogUrl: "https://collator.app/{{ f.slug }}/"
   activePage: "{{ f.slug }}"
   crumb: "{{ f.label }}"
 ---
 <section class="bg-night pt-14">
-  <div class="max-w-6xl mx-auto px-6 md:px-8 pt-14 pb-16 grid {% if f.videos.length or f.shots %}md:grid-cols-2{% endif %} gap-10 items-center">
+  <div class="max-w-6xl mx-auto px-6 md:px-8 pt-14 pb-16 grid {% if f.shots or f.videos.length %}md:grid-cols-2{% endif %} gap-10 items-center">
     <div>
       <p class="label-overline text-marigold mb-4">{{ f.label }}</p>
       <h1 class="font-bold tracking-tight text-parchment leading-[1.1] text-[2.25rem] md:text-[3.25rem] mb-5">{{ f.headline }}</h1>
       {% if f.story %}<p class="text-parchment-dim text-[1.0625rem] leading-relaxed mb-8 max-w-md">{{ f.story }}</p>{% endif %}
       {% include "partials/download-buttons.njk" %}
     </div>
-    {% if f.videos.length %}
-    <div class="flex justify-center gap-4">
-      {% for v in f.videos %}
-      <div class="w-full max-w-[260px] aspect-[9/16] rounded-[20px] overflow-hidden bg-black border border-night-line">
-        <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-      {% endfor %}
-    </div>
-    {% elif f.shots %}
+    {% if f.shots %}
     <div class="flex justify-center gap-4">
       {% for s in f.shots %}
       <figure class="w-full max-w-[240px]">
         <img src="/assets/screens/{{ s.file }}.webp" alt="{{ s.alt }}" width="603" height="1311" loading="{{ 'eager' if loop.first else 'lazy' }}" class="w-full h-auto rounded-[28px] border border-night-line">
       </figure>
+      {% endfor %}
+    </div>
+    {% elif f.videos.length %}
+    <div class="flex justify-center gap-4">
+      {% for v in f.videos %}
+      <div class="w-full max-w-[260px] aspect-[9/16] rounded-[20px] overflow-hidden bg-black border border-night-line">
+        <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
       {% endfor %}
     </div>
     {% endif %}
@@ -57,20 +56,26 @@ eleventyComputed:
   </div>
 </section>
 
+{% if f.shots and f.videos.length %}
+<section class="bg-canvas pb-16 px-6 md:px-8">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="font-bold tracking-tight text-[1.75rem] leading-[1.15] mb-2 text-ink">Watch the walkthrough</h2>
+    <p class="text-muted text-[.9375rem] mb-6">Recorded in Collator 2.0. The screens above are from 3.1.</p>
+    <div class="flex flex-wrap gap-4">
+      {% for v in f.videos %}
+      <div class="w-full max-w-[260px] aspect-[9/16] rounded-[20px] overflow-hidden bg-black border border-hair">
+        <iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/{{ v.id }}?rel=0" title="{{ v.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="bg-tint border-y border-hair py-16 px-6 md:px-8">
   <div class="max-w-[640px] mx-auto">
     <h2 class="font-bold tracking-tight text-[1.75rem] leading-[1.15] mb-6 text-ink">Questions</h2>
-    <div class="divide-y divide-hair">
-      {% for item in f.faq %}
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">{{ item.q }}</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">{{ item.a }}</p>
-      </details>
-      {% endfor %}
-    </div>
+    {% set faqs = f.faq %}{% include "partials/faq.njk" %}
     {% if f.reads %}
     <p class="label-overline text-muted mt-10 mb-3">Read more</p>
     <ul class="space-y-2">
@@ -80,7 +85,7 @@ eleventyComputed:
   </div>
 </section>
 
-<section id="download" class="bg-canvas py-16 px-6 md:px-8">
+<section class="bg-canvas py-16 px-6 md:px-8">
   <div class="max-w-6xl mx-auto">
     <p class="label-overline text-marigold-deep mb-4">More of what Collator does</p>
     <div class="flex flex-wrap gap-3 mb-12">
@@ -90,13 +95,3 @@ eleventyComputed:
     </div>
   </div>
 </section>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [{% for item in f.faq %}
-    { "@type": "Question", "name": {{ item.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}
-  ]
-}
-</script>

@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+title: "Page not found | Collator"
+description: "This page isn't on collator.app. Try the features, pricing, comparisons or the blog."
+permalink: /404.html
+noindex: true
+eleventyExcludeFromCollections: true
+---
+<section class="bg-canvas pt-14">
+  <div class="max-w-[640px] mx-auto px-6 md:px-8 pt-16 pb-20">
+    <p class="label-overline text-marigold-deep mb-3">404</p>
+    <h1 class="font-bold tracking-tight text-[2.5rem] leading-[1.15] text-ink mb-4">This page isn't here.</h1>
+    <p class="text-dim text-[1.0625rem] leading-relaxed mb-8">It may have moved when Collator 3.1 arrived. Try one of these.</p>
+    <div class="flex flex-wrap gap-3">
+      {% for l in [["/", "Home"], ["/home-and-search/", "Features"], ["/pricing/", "Pricing"], ["/compare/", "Compare"], ["/blog/", "Blog"], ["/support/", "Support"]] %}
+      <a href="{{ l[0] }}" class="inline-flex items-center gap-2 px-5 py-3 bg-card border border-hair rounded-[20px] text-ink text-[.9375rem] font-medium hover:border-marigold-deep transition-colors">{{ l[1] }} &rarr;</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

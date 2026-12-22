@@ -1,0 +1,14 @@
+<div class="divide-y divide-hair">
+  {% for item in faqs %}
+  <details class="group py-4">
+    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+      <span class="text-ink text-[.9375rem] font-medium">{{ item.q }}</span>
+      {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
+    </summary>
+    <p class="text-dim text-[.9375rem] leading-relaxed mt-3">{{ item.a | safe }}</p>
+  </details>
+  {% endfor %}
+</div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for item in faqs %}{"@type":"Question","name":{{ item.q | dump | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ item.a | striptags | dump | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}
+</script>

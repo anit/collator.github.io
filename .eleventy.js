@@ -26,6 +26,9 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter('plain', (html) => String(html)
     .replace(/<(script|style|svg)[\s\S]*?<\/\1>/g, '')
+    .replace(/<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (m, href, text) => `${text} (${href.startsWith('/') ? 'https://collator.app' + href : href})`)
+    .replace(/<h2[^>]*>/g, '\n### ').replace(/<h3[^>]*>/g, '\n#### ')
+    .replace(/<li[^>]*>/g, '- ')
     .replace(/<\/(p|h[1-6]|li|tr|table|ul|ol|blockquote)>/g, '\n')
     .replace(/<br\s*\/?>/g, '\n')
     .replace(/<[^>]+>/g, '')

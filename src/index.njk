@@ -1,10 +1,9 @@
 ---
 layout: layouts/base.njk
-title: "Collator: family vault app for Indian families, in India and abroad"
+title: "Collator: family vault app for Indian families and NRIs"
 description: "A private family vault for Indian families in India and abroad. Documents, assets, passwords and legal heirs from India and 18 countries, on your phone."
-ogTitle: "Collator: One vault. Your entire estate."
-ogDescription: "A private vault for documents, assets, policies and people. Everything stored on your device. Your data never leaves your phone."
-ogUrl: "https://collator.app"
+ogTitle: "Collator: one vault for your entire estate"
+ogDescription: "Documents, assets, passwords and legal heirs for Indian families in India and abroad. It stays on your phone, with no account and no Collator server."
 ctaHref: "#download"
 headerOverlay: true
 ---
@@ -27,13 +26,8 @@ headerOverlay: true
         {% include "partials/download-buttons.njk" %}
       </div>
 
-      <!-- App preview -->
-      <div class="hidden md:flex items-center justify-center">
-        <div class="w-[260px] aspect-[9/19.5] rounded-[40px] border-2 border-parchment/10 bg-parchment/[.03] overflow-hidden opacity-30 hover:opacity-100 transition-opacity duration-500">
-          <video class="block w-full h-full object-cover rounded-[38px]" autoplay muted loop playsinline poster="/assets/video/hero-demo-poster.jpg">
-            <source src="/assets/video/hero-demo.mp4" type="video/mp4">
-          </video>
-        </div>
+      <div class="flex items-center justify-center pb-12 md:pb-0">
+        <img src="/assets/screens/home_overview_top.webp" alt="Collator Home in 3.1: Quick access, then counts of people, assets, documents and places, the will, bundles and passwords" width="603" height="1311" fetchpriority="high" class="w-[220px] md:w-[270px] h-auto rounded-[36px] border-2 border-parchment/10 shadow-2xl">
       </div>
 
     </div>
@@ -51,11 +45,11 @@ headerOverlay: true
     <div>
       <div class="pb-6 border-b-2 border-dashed border-hair">
         <p class="font-normal tabular-nums tracking-tight text-[3rem] leading-none text-ink"><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244475&reg=3&lang=1" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors">&#8377;73,000<br>crore</a></p>
-        <p class="text-muted text-sm mt-2 leading-snug"><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244475&reg=3&lang=1" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors underline decoration-dotted underline-offset-4">sitting unclaimed in bank deposits, insurance and mutual funds.</a></p>
+        <p class="text-muted text-sm mt-2 leading-snug"><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244475&reg=3&lang=1" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors underline decoration-dotted underline-offset-4">unclaimed in public sector bank deposits, insurance and mutual funds. (Finance Ministry, 2026)</a></p>
       </div>
       <div class="pt-6">
-        <p class="font-normal tabular-nums tracking-tight text-[3rem] leading-none text-ink"><a href="https://cleartax.in/s/succession-certificate-format" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors">3 to 6<br>months</a></p>
-        <p class="text-muted text-sm mt-2 leading-snug"><a href="https://cleartax.in/s/succession-certificate-format" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors underline decoration-dotted underline-offset-4">for a succession certificate when no nominee was named.</a></p>
+        <p class="font-normal tabular-nums tracking-tight text-[3rem] leading-none text-ink"><a href="https://www.bankbazaar.com/govt-utility/succession-certificate.html" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors">5 to 7<br>months</a></p>
+        <p class="text-muted text-sm mt-2 leading-snug"><a href="https://www.bankbazaar.com/govt-utility/succession-certificate.html" target="_blank" rel="noopener" class="hover:text-marigold-deep transition-colors underline decoration-dotted underline-offset-4">for a succession certificate, if nobody objects. (BankBazaar)</a></p>
       </div>
     </div>
   </div>
@@ -67,52 +61,52 @@ headerOverlay: true
     <h2 class="font-bold tracking-tight text-[2.25rem] leading-[1.15] mb-12 text-ink">Organised the way you think.</h2>
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
 
-      <div class="bg-card border border-hair rounded-[20px] p-5">
+      <a href="/documents/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
           {% icon "file-text", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[.875rem] text-ink mb-2">Documents and IDs</h3>
         <p class="text-muted text-[.8125rem] leading-relaxed">Aadhaar, PAN, passport, policies, deeds, wills.</p>
-      </div>
+      </a>
 
-      <div class="bg-card border border-hair rounded-[20px] p-5">
+      <a href="/assets/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
           {% icon "landmark", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[.875rem] text-ink mb-2">Assets and investments</h3>
         <p class="text-muted text-[.8125rem] leading-relaxed">Property, vehicles, deposits, mutual funds, PPF.</p>
-      </div>
+      </a>
 
-      <div class="bg-card border border-hair rounded-[20px] p-5">
+      <a href="/people/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
           {% icon "users", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[.875rem] text-ink mb-2">People and advisors</h3>
-        <p class="text-muted text-[.8125rem] leading-relaxed">Family, and the doctor, CA, lawyer who help.</p>
-      </div>
+        <p class="text-muted text-[.8125rem] leading-relaxed">Family, and the doctor, CA and lawyer, a tap from a call.</p>
+      </a>
 
-      <div class="bg-card border border-hair rounded-[20px] p-5">
+      <a href="/originals/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
           {% icon "lock", "w-[18px] h-[18px]" %}
         </div>
-        <h3 class="font-semibold text-[.875rem] text-ink mb-2">Custody</h3>
+        <h3 class="font-semibold text-[.875rem] text-ink mb-2">Where originals are</h3>
         <p class="text-muted text-[.8125rem] leading-relaxed">Where every physical original is kept.</p>
-      </div>
+      </a>
 
-      <div class="bg-card border border-hair rounded-[20px] p-5">
+      <a href="/nominees/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
           {% icon "share-2", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[.875rem] text-ink mb-2">Succession</h3>
         <p class="text-muted text-[.8125rem] leading-relaxed">Wills, heirs and the gaps between them.</p>
-      </div>
+      </a>
 
       <a href="/passwords/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
           {% icon "key-round", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[.875rem] text-ink mb-2">Passwords</h3>
-        <p class="text-muted text-[.8125rem] leading-relaxed">On the account they open, behind Face ID.</p>
+        <p class="text-muted text-[.8125rem] leading-relaxed">On the account they open, behind Face ID or a fingerprint.</p>
       </a>
 
       <a href="/countries/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
@@ -120,15 +114,15 @@ headerOverlay: true
           {% icon "globe", "w-[18px] h-[18px]" %}
         </div>
         <h3 class="font-semibold text-[.875rem] text-ink mb-2">18 countries</h3>
-        <p class="text-muted text-[.8125rem] leading-relaxed">US, UK, UAE and more, next to India.</p>
+        <p class="text-muted text-[.8125rem] leading-relaxed">US, UK, UAE and more, in 56 currencies.</p>
       </a>
 
-      <a href="/countries/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
+      <a href="/home-and-search/" class="bg-card border border-hair rounded-[20px] p-5 hover:border-marigold-deep transition-colors">
         <div class="w-9 h-9 bg-inset rounded-[12px] flex items-center justify-center mb-4 text-marigold-deep">
-          {% icon "coins", "w-[18px] h-[18px]" %}
+          {% icon "search", "w-[18px] h-[18px]" %}
         </div>
-        <h3 class="font-semibold text-[.875rem] text-ink mb-2">56 currencies</h3>
-        <p class="text-muted text-[.8125rem] leading-relaxed">Every amount in its own. One family total.</p>
+        <h3 class="font-semibold text-[.875rem] text-ink mb-2">Home and search</h3>
+        <p class="text-muted text-[.8125rem] leading-relaxed">Four layouts. Find any name or number.</p>
       </a>
 
     </div>
@@ -142,69 +136,15 @@ headerOverlay: true
   <div class="max-w-[640px] mx-auto">
     <h2 class="font-bold tracking-tight text-[2.25rem] leading-[1.15] mb-6 text-ink">Frequently asked questions</h2>
 
-    <div class="divide-y divide-hair">
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">Where is my data stored?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          On your phone. Collator doesn't have a server, so there's nothing for us to see, lose or hand over. If you back up, the copy goes to your own iCloud or Google account. Read more on our <a href="/privacy" class="text-marigold-deep underline-offset-4 hover:underline">privacy page</a>.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">What happens if I lose my phone?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          If you have iCloud or Google account backup turned on, restoring your new phone from that backup brings your vault back too. This is why we recommend keeping device backups on, since we can't recover anything ourselves.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">Can I get my data out of Collator?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          Yes. Export the whole vault as one file whenever you want. Export, restore, viewing and editing always work, whether or not you've bought Collator Lifetime.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">What does Collator cost?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          A vault holds 15 records: assets plus current documents. People, places, passwords and files never count. After that, Collator Lifetime is a one-time purchase in your local currency. There's no subscription, and nothing you've added is ever locked.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">How do I restore my purchase on a new device?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          Open Settings inside the app and choose Restore Purchases, while signed in with the same Apple ID or Google account you originally purchased with.
-        </p>
-      </details>
-
-      <details class="group py-4">
-        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <span class="text-ink text-[.9375rem] font-medium">How do I delete my information?</span>
-          {% icon "chevron-down", "w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" %}
-        </summary>
-        <p class="text-dim text-[.9375rem] leading-relaxed mt-3">
-          Delete individual records from within the app at any time, or uninstall Collator to remove everything stored locally. Whether a copy remains in your personal device backup is controlled by your iCloud or Google account settings.
-        </p>
-      </details>
-
-    </div>
+    {% set faqs = [
+      { q: "Where is my data stored?", a: 'On your phone. There\'s no account and no Collator server, so there\'s nothing for us to see, lose or hand over. Backups go only where you send them. Read more on our <a href="/privacy/" class="text-marigold-deep underline-offset-4 hover:underline">privacy page</a>.' },
+      { q: "What happens if I lose my phone?", a: "On iPhone, tap Back up now in Settings and the vault goes to your own iCloud. Google backup on Android keeps your records but not the photos and PDFs. On either, Export vault makes one .zip of everything, to keep in your own drive. Passwords on a new phone open with your recovery key. We can't recover anything ourselves." },
+      { q: "Can I get my data out of Collator?", a: "Yes. Export the whole vault as one file whenever you want. Export, restore, viewing and editing always work, whether or not you've bought Collator Lifetime." },
+      { q: "What does Collator cost?", a: 'A vault holds 15 records: assets plus current documents. People, places, passwords, files and older versions never count. After that, Collator Lifetime is a one-time purchase in your local currency. There\'s no subscription, and nothing you\'ve added is ever locked. See <a href="/pricing/" class="text-marigold-deep underline-offset-4 hover:underline">pricing</a>.' },
+      { q: "How do I restore my purchase on a new phone?", a: "Open Settings in the app and tap Restore purchases, signed in with the Apple ID or Google account you bought it with." },
+      { q: "How do I delete my information?", a: "Delete any record at any time. To delete everything, open Settings, Vault & backup, Erase all data and type ERASE. Copies in your own iCloud backup, Google backup or exported files stay until you delete them there." }
+    ] %}
+    {% include "partials/faq.njk" %}
 
     <p class="text-dim text-[.9375rem] leading-relaxed mt-8">
       Didn't find what you're looking for? Email us at <a href="mailto:{{ site.contactEmail }}" class="text-marigold-deep underline-offset-4 hover:underline">{{ site.contactEmail }}</a> and we'll help directly.

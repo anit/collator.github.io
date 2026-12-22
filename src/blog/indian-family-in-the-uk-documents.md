@@ -7,15 +7,18 @@ faq:
     a: "UK residents are generally taxed on worldwide income, and the remittance basis for non-doms ended in April 2025. The India-UK tax treaty can prevent double tax. Check with a UK tax adviser and an Indian CA."
   - q: "Does a UK Will cover my flat in India?"
     a: "Not reliably. Indian property usually follows Indian succession rules, so many families keep a separate Indian Will. Ask a lawyer in each country."
+  - q: "Does UK inheritance tax apply to my Indian property?"
+    a: "It can. Since April 2025, long-term UK residents can owe inheritance tax on worldwide assets, and from 6 April 2027 most unused pensions count towards the estate. Ask a UK adviser."
   - q: "What replaced the BRP card?"
     a: "The UK has moved to eVisas, an online record of your immigration status linked to your passport. Keep your UKVI account login safe and note which passport it's linked to."
+related: ["indian-family-in-the-us-documents", "indian-family-in-the-uae-documents", "nri-family-document-checklist"]
 ---
 
-An Indian family in the UK keeps papers in two places: the British ones at home in London, Leicester or Manchester, and the Indian ones with your parents in India. Your partner needs to find both. Here's the list.
+An Indian family in the UK keeps papers in two places. The British ones are at home in London, Leicester or Manchester, and the Indian ones are with your parents in India. Your partner needs to find both. Here's the list.
 
 ## The UK side
 **Identity and status**
-- British passport, or your Indian passport
+- British passport, if you've naturalised
 - eVisa (the UKVI account that replaced the BRP card) and the passport it's linked to
 - National Insurance number
 - Driving licence
@@ -50,6 +53,6 @@ An Indian family in the UK keeps papers in two places: the British ones at home 
 - **Who to call.** The UK accountant, the Indian CA, the relationship manager at the Indian bank.
 
 ## One vault for both
-In [Collator](/countries/), turn on the United Kingdom and its papers appear next to India's: NI number and ISA among them, beside the NRO account, the flat and who inherits each. Each comes with official guides. Amounts stay in pounds and rupees, with one approximate family total, and each document records where its original is kept.
+In [Collator](/countries/), turn on the United Kingdom and its papers appear next to India's: NI number and ISA among them, beside the NRO account, the flat and who inherits each. Each comes with official guides. Amounts stay in pounds and rupees, with one approximate family total, and each document records [where its original is kept](/originals/). Logins sit [on the accounts they open](/passwords/).
 
 Everything stays on your phone. There's no account. For other countries, see the [NRI family document checklist](/blog/nri-family-document-checklist/).

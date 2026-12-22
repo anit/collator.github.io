@@ -4,44 +4,44 @@ eleventyExcludeFromCollections: true
 ---
 # Collator: full text
 
-> The full text of collator.app for AI assistants: what Collator is, every feature page, every comparison and every blog post. The short version is at {{ site.url }}/llms.txt.
+> The full text of collator.app for AI assistants: what Collator is, every feature page, every comparison and every blog post. Pricing and the 15-record rule are in the key facts. The short version is at {{ site.url | safe }}/llms.txt.
 
 {% include "partials/llms-facts.njk" %}
 
 {%- for f in features %}
 
-## {{ f.label }} ({{ site.url }}/{{ f.slug }}/)
+## {{ f.label | safe }} ({{ site.url | safe }}/{{ f.slug | safe }}/)
 
-{{ f.headline }} {{ f.story }}
+{{ f.headline | safe }} {{ f.story | safe }}
 {% for p in f.points %}
-- {{ p.title }}: {{ p.text }}
+- {{ p.title | safe }}: {{ p.text | safe }}
 {%- endfor %}
 {% for q in f.faq %}
-Q: {{ q.q }}
-A: {{ q.a }}
+Q: {{ q.q | safe }}
+A: {{ q.a | safe }}
 {% endfor %}
 {%- endfor %}
 
 {%- for c in competitors %}
 
-## Collator vs {{ c.full }} ({{ site.url }}/compare/{{ c.slug }}/)
+## Collator vs {{ c.full | safe }} ({{ site.url | safe }}/compare/{{ c.slug | safe }}/)
 
-{{ c.hero }} Facts from {{ c.source }}, checked {{ c.checked }}.
+{{ c.hero | safe }} Facts from {{ c.source | safe }}, checked {{ c.checked | safe }}.
 {% for r in c.table %}
-- {{ r.label }}: Collator, {{ r.collator }}. {{ c.name }}, {{ r.them }}.
+- {{ r.label | safe }}: Collator, {{ r.collator | safe }}. {{ c.name | safe }}, {{ r.them | safe }}.
 {%- endfor %}
-- Pick {{ c.name }} if you want: {{ c.pick | join("; ") }}.
+- Pick {{ c.name | safe }} if you want: {{ c.pick | join("; ") | safe }}.
 {%- endfor %}
 
 {%- for post in collections.posts | reverse %}
 
-## {{ post.data.title }} ({{ site.url }}{{ post.url }})
+## {{ post.data.title | safe }} ({{ site.url | safe }}{{ post.url | safe }})
 
-Published {{ post.date | readableDate }}{% if post.data.updated %}, updated {{ post.data.updated | readableDate }}{% endif %}.
+Published {{ post.date | readableDate | safe }}{% if post.data.updated %}, updated {{ post.data.updated | readableDate | safe }}{% endif %}.
 
-{{ post.content | plain }}
+{{ post.content | plain | safe }}
 {% for q in post.data.faq %}
-Q: {{ q.q }}
-A: {{ q.a }}
+Q: {{ q.q | safe }}
+A: {{ q.a | safe }}
 {% endfor %}
 {%- endfor %}

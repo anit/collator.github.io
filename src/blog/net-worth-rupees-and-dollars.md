@@ -35,6 +35,6 @@ Indian families think in lakh and crore: ₹2.50 Cr, ₹5.20 L, ₹1,23,45,678. 
 Keep loans in their own list. Collator doesn't subtract them from net worth.
 
 ## How Collator does it
-In [Collator](/countries/), every amount is entered and kept in its own currency, from 56. The net worth card on the Assets tab shows one approximate total in your vault currency, what's held in each currency and when it was last valued. It's hidden behind dots until you tap the eye. Updating takes about 15 seconds an asset: a keypad, last time's value as a hint, then a review of the new total and how it changed. Each update is saved as a dated snapshot.
+In [Collator](/countries/), every amount is entered and kept in its own currency, from 56. The net worth card on the [Assets](/assets/) tab shows one approximate total in your vault currency, what's held in each currency and when it was last valued. It's hidden behind dots until you tap the eye. Updating takes about 15 seconds an asset: a keypad, last time's value as a hint, then a review of the new total and how it changed. Each update is saved as a dated snapshot.
 
 The rates are fixed and work offline. Nothing connects to your bank, and the numbers stay on your phone.

@@ -29,10 +29,10 @@ Soult calls itself a "digital life vault". You list your assets, documents, insu
 You want a company to keep everything in the cloud and hand it over after you die, and you're comfortable paying each year for that.
 
 ## The alternative I build
-Collator works the other way. It stays on your phone, with no account and no Collator server, so there's nothing we can open. Since version 3.1 it keeps passwords too. It also notes where each *original* paper is kept (which locker, which drawer, which relative), because a bank asks for the original passbook, not a scan. You buy it once.
+Collator works the other way. It stays on your phone, with no account and no Collator server, so there's nothing we can open. Since version 3.1 it keeps passwords too. It also notes where each *original* paper is kept (which locker, which drawer, which relative), because a bank asks for the original passbook, not a scan. Start with 15 records, then Collator Lifetime is a one-time purchase.
 
-Handing it over is up to you. Your family can pick up your phone, or you can export the whole vault as one file and give it to your executor now, on a pen drive, by email or with your Will. They import it and see everything. There's no death claim and no approval, and nothing depends on my company still existing.
+Handing it over is up to you. Your family can pick up your phone, or you can export the whole vault as one file and keep it with your Will, along with your recovery key. Your executor restores it in Collator on a phone of their own and enters the key to open the passwords. There's no death claim and no approval. Export again after big changes, since the file is a copy from that day.
 
 Full side by side: [Collator vs Soult](/compare/soult/).
 
-**Updated 22 December 2026:** Collator 3.1 adds passwords, kept on the record they open and behind Face ID on every open, plus papers from 18 countries beyond India and amounts in 56 currencies. See [what's new in 3.1](/blog/collator-3-1/).
+**Updated 22 December 2026:** Collator 3.1 adds passwords, kept on the record they open and behind Face ID, a fingerprint or your screen lock on every open, plus papers from 18 countries beyond India and amounts in 56 currencies. See [what's new in 3.1](/blog/collator-3-1/).

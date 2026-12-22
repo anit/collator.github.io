@@ -73,8 +73,16 @@ for (const file of pages) {
   const html = fs.readFileSync(file, 'utf8');
   const doubled = html.match(/&amp;(#\d+|#x[0-9a-f]+|[a-z]+);/i);
   if (doubled) fail(file, `double-escaped entity ${doubled[0]}`);
+  const meta = [...html.matchAll(/<meta (?:name|property)="(?:description|og:[a-z:]+|twitter:[a-z:]+)"\s+content="([^"]*)"/g)].map((m) => m[1]).join('\n');
+  checkCopy(file, visibleText(meta));
   if (/http-equiv="refresh"|<meta name="robots" content="noindex/.test(html)) continue;
   checkCopy(file, visibleText(html));
+
+  const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i))) fail(file, `duplicate id "${id}"`);
+  const ogUrl = html.match(/<meta property="og:url"\s+content="([^"]*)"/)?.[1];
+  const canonical = html.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
+  if (ogUrl && canonical && ogUrl !== canonical) fail(file, `og:url ${ogUrl} differs from canonical ${canonical}`);
 
   const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.trim();
   const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim();
@@ -92,6 +100,7 @@ for (const file of pages) {
   }
 
   for (const [, href] of html.matchAll(/href="(\/[^"#?]*)/g)) {
+    if (!href.endsWith('/') && !path.extname(href)) fail(file, `internal link ${href} needs a trailing slash`);
     const target = path.join(SITE, href);
     const ok = fs.existsSync(target) && (fs.statSync(target).isFile() || fs.existsSync(path.join(target, 'index.html')));
     if (!ok) fail(file, `broken internal link ${href}`);

@@ -1,5 +1,5 @@
 ---
-title: "How to leave your passwords to your family, without handing over your phone"
+title: "How to leave passwords to your family, without your phone"
 description: "What Apple's Legacy Contact, Google's Inactive Account Manager, Bitwarden and 1Password pass on to your family, what they leave out and a five-step plan."
 date: 2026-12-22
 faq:
@@ -41,13 +41,13 @@ A password manager answers "what's the password?". The family's first question i
 1. **List the accounts that matter:** banks, demat, mutual funds, insurance, email, the phone itself. Ten to twenty is usual.
 2. **Next to each one, write where its login lives.** For example, "Apple Passwords on my iPhone", "1Password" or "with the CA".
 3. **Set up your provider's handover.** Add a Legacy Contact on Apple, a plan in Google's Inactive Account Manager, Emergency Access in Bitwarden or print the 1Password Emergency Kit.
-4. **Keep the recovery key with your Will.** On paper, not in the phone it unlocks.
+4. **Keep each recovery key with your Will.** Collator's recovery key, Apple's access key and the 1Password Emergency Kit. On paper, not in the phone it unlocks.
 5. **Tell one person where the list is.** That's all they need to know today.
 
 ## Where Collator fits
 In [Collator](/passwords/), each password sits on the record it opens, such as the net banking login on the bank account or the PIN on the locker.
 
 <img src="/assets/screens/passwords_detail_hidden.webp" alt="An EPFO login in Collator with the password hidden and where two-step codes come from" width="603" height="1311" loading="lazy" class="w-full max-w-[260px] h-auto rounded-[28px] border border-hair my-8">
- Every open asks for Face ID or a fingerprint, and the values clear from the screen and the clipboard after 30 seconds. If a login already lives in Apple Passwords or 1Password, mark it as kept there, with a hint, and Collator records where to look without holding the secret. A recovery key you keep with your Will opens the passwords on a new phone.
+ Every open asks for Face ID, a fingerprint or your screen lock, and the values clear from the screen and the clipboard after 30 seconds. If a login already lives in Apple Passwords or 1Password, mark it as kept there, with a hint, and Collator records where to look without holding the secret. To hand it over without your phone, export the vault as one file and keep it with your recovery key and your Will. Your executor restores the file in Collator and enters the key to open the passwords. Without the key, the passwords can't be opened and only their labels remain.
 
-Everything stays on your phone. There's no account and no Collator server. You hand it over yourself, as the phone or one exported file for your executor.
+Everything stays on your phone, with no account and no Collator server.

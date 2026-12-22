@@ -20,7 +20,7 @@ const list = [
       limits: '3 / 20 / 30 by plan', passwords: 'Yes', memories: 'Yes', languages: '9 languages',
     },
     pick: ['A company to store it in the cloud', 'Executors to log in on their own phones', 'The app in an Indian language'],
-    faq: [{ q: 'Can I move from Soult to Collator?', a: 'Yes. Download your documents from Soult while your plan is active, then add them to Collator. Most families finish in an afternoon.' }],
+    faq: [{ q: 'Can I move from Soult to Collator?', a: 'Yes. Download your documents from Soult while your plan is active, then add them to Collator.' }],
     alt: {
       summary: 'A cloud "digital life vault" for assets, documents, memories and passwords, opened to executors after a death claim.',
       best: 'People who want a company to hold everything', platforms: 'iPhone, Android',
@@ -68,7 +68,7 @@ const list = [
       closes: 'Needs Trustworthy running', price: '$10 to $40 a month, paid yearly', stop: 'Resubscribe to get back in', android: 'Yes', passwords: 'Yes', india: 'Not mentioned',
     },
     pick: ['Family members with their own logins', 'A concierge to help you organise (Platinum)', 'Breach alerts on stored passwords'],
-    faq: [{ q: 'Can Trustworthy hold Indian documents?', a: "You can upload any file. But Trustworthy is a San Francisco company priced in dollars, and its pages don't mention Indian nominees, legal heirs or Indian document types. Collator records those next to your US papers." }],
+    faq: [{ q: 'Can Trustworthy hold Indian documents?', a: "You can upload any file. But Trustworthy is a San Francisco company priced in dollars, and its pages don't mention Indian nominees, legal heirs or Indian document types. Collator records Indian document types and each asset's legal heirs next to your US papers." }],
     alt: {
       summary: 'A US family vault for documents, accounts and estate papers. Collaborators get Legacy Access after a verified death.',
       best: 'US households who want several logins and a concierge', platforms: 'iPhone, Android, web',
@@ -112,7 +112,7 @@ const collatorAlt = {
 };
 
 const collatorRows = {
-  where: 'Your phone', open: 'Impossible', handover: 'Phone or exported file', closes: 'Yes',
+  where: 'Your phone', open: 'No', handover: 'Phone or exported file', closes: 'Yes',
   price: 'Pay once', stop: 'Nothing changes', originals: 'Yes', limits: '15 records, then pay once', passwords: 'Yes, on your phone', memories: 'No',
   languages: 'English', will: 'No', android: 'Yes', property: 'Yes', list: 'Yes', india: 'India and 18 countries',
 };

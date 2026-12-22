@@ -1,6 +1,6 @@
 ---
 title: "Nominee vs legal heir in India: who keeps the money"
-description: "A nominee collects the money. The Will or the legal heirs decide who keeps it. What the 2023 Supreme Court ruling and the 2025 four-nominee rule mean for families."
+description: "A nominee collects the money. The Will or the legal heirs decide who keeps it. What the 2023 Supreme Court ruling and the 2025 four-nominee rule mean."
 date: 2026-12-22
 faq:
   - q: "Is a nominee the legal owner in India?"
@@ -11,6 +11,7 @@ faq:
     a: "The family usually has to prove who the heirs are, often with a succession certificate from a court."
   - q: "Does a Will override a nomination?"
     a: "For shares, the 2023 ruling says succession law decides, so the nominee holds them for the heirs under the Will or, with no Will, under the law. Ask a lawyer about your own case."
+related: ["nri-family-document-checklist", "leave-passwords-to-family", "best-family-document-apps-india"]
 ---
 
 *Not legal advice. The facts come from the Supreme Court's judgment of 14 December 2023 and the Finance Ministry's notice on the Banking Laws (Amendment) Act, 2025. Ask a lawyer about your own case.*
@@ -21,7 +22,7 @@ A nominee is the person a bank, fund or company pays when the account holder die
 In *Shakti Yezdani v. Jayanand Jayant Salgaonkar* (14 December 2023), the Supreme Court held that a nominee for shares doesn't become their absolute owner. The company can pay the nominee and be done, but the nominee holds the shares for the legal heirs, and succession law decides who keeps them. The judgment notes that courts have taken the same view of other nominations, including bank deposits under the Banking Regulation Act. ([Judgment](https://api.sci.gov.in/supremecourt/2017/3101/3101_2017_7_1501_49073_Judgement_14-Dec-2023.pdf))
 
 ## Up to four nominees on a bank account
-Since 1 November 2025, the Banking Laws (Amendment) Act, 2025 lets you name up to four nominees on a bank deposit, either together with a share each or one after another. Lockers and articles in safe custody can have nominees too. ([Finance Ministry, via PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2181734))
+Since 1 November 2025, the Banking Laws (Amendment) Act, 2025 lets you name up to four nominees on a bank deposit, either together with a share each or one after another. Lockers and articles in safe custody can have up to four nominees too, but only one after another. ([Finance Ministry, via PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2181734))
 
 ## Where it goes wrong
 - **No nominee.** The family has to prove who the heirs are, often with a succession certificate from a court.

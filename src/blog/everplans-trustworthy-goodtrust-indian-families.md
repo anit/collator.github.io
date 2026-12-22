@@ -8,7 +8,7 @@ faq:
   - q: "Can a US Will cover property in India?"
     a: "Indian property usually follows Indian succession rules, so many NRIs keep a separate Indian Will for Indian assets. Ask a lawyer in each country."
   - q: "What's an alternative to Everplans for Indian families?"
-    a: "Collator keeps Indian and foreign papers in one vault on your phone, covering India and 18 other countries, including the US, with legal heirs and amounts in lakh and crore. It's a one-time purchase."
+    a: "Collator keeps Indian and foreign papers in one vault on your phone, covering India and 18 other countries, including the US, with legal heirs and amounts in lakh and crore. Start with 15 records, then Collator Lifetime is a one-time purchase."
 ---
 
 *I build Collator. The facts below come from each company's own pricing, FAQ and security pages, checked on 22 December 2026. Where they're the better pick, I say so.*
@@ -37,7 +37,7 @@ A Will, trust and directives package with a digital vault.
 
 ## The Indian gaps
 None of the three is built around how Indian estates pass on:
-- **Nominee vs legal heir.** In India a nominee often only collects the money for the legal heirs. A US app has no field for the difference.
+- **Nominee vs legal heir.** In India a nominee often only collects the money for the legal heirs. A US app doesn't record legal heirs at all. Collator records each asset's owners and legal heirs.
 - **Indian paperwork.** Sale deeds and mutation records, society share certificates, PPF, EPF and UAN, NRE and NRO accounts, demat accounts with their depository participant.
 - **Where the original is.** An Indian bank or sub-registrar asks for the original deed or passbook, which is often in a parent's almirah or a bank locker.
 - **Lakh and crore.** Amounts your parents can read.
@@ -48,4 +48,4 @@ None of the three is built around how Indian estates pass on:
 
 It doesn't draft Wills or offer a concierge. If that's what you need, GoodTrust and Trustworthy do it well. Use one of them for the US documents and Collator for the whole family list.
 
-It stays on your phone, with no account and no Collator server. It's one purchase, not a yearly plan. [Pricing](/pricing/).
+It stays on your phone, with no account and no Collator server. It doesn't share a live vault with Deputies or collaborators. Your family gets the phone or an exported file. Start with 15 records, then pay once, not yearly. [Pricing](/pricing/).

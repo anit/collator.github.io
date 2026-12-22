@@ -6,7 +6,7 @@
   <title>{{ title }}</title>
   <meta name="description" content="{{ description }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  {% if not noindex %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
+  {% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">{% endif %}
   <meta name="apple-itunes-app" content="app-id=6791439666">
   <link rel="alternate" type="application/atom+xml" title="Collator blog" href="{{ site.url }}/feed.xml">
   <meta name="theme-color" content="#F3EEE3">
@@ -15,7 +15,7 @@
   <meta property="og:type"        content="{{ ogType or 'website' }}">
   {% if ogType == 'article' %}<meta property="article:published_time" content="{{ page.date | isoDate }}">
   {% if updated %}<meta property="article:modified_time" content="{{ updated | isoDate }}">{% endif %}{% endif %}
-  <meta property="og:url"         content="{{ ogUrl }}">
+  <meta property="og:url"         content="{{ site.url }}{{ page.url }}">
   <meta property="og:site_name"   content="Collator">
   <meta property="og:image"       content="{{ site.url }}{{ ogImage or '/assets/og-image.png' }}">
   <meta property="og:image:width" content="1200">
@@ -57,9 +57,9 @@
         "@id": "{{ site.url }}/#app",
         "name": "Collator",
         "alternateName": ["Collator Family Vault", "Collator family vault app"],
-        "description": "A private family vault for Indian families in India and abroad. Documents, assets, passwords, nominees, people and where every original is kept, across India and 18 other countries. It stays on your phone, with no account and no Collator server.",
+        "description": "A private family vault for Indian families in India and abroad. Documents, assets with their owners and legal heirs, passwords, people and where every original is kept, across India and 18 other countries. It stays on your phone, with no account and no Collator server.",
         "softwareVersion": "3.1",
-        "featureList": ["Documents and IDs", "Assets and net worth in 56 currencies", "Passwords, PINs and recovery phrases behind Face ID", "Owners, legal heirs and the Will", "Where every original paper is kept", "Renewal reminders", "18 countries beyond India", "Official-source guides"],
+        "featureList": ["Four Home layouts and vault-wide search", "Documents and IDs", "Assets and net worth in 56 currencies", "Passwords, PINs and recovery phrases behind Face ID", "Owners, legal heirs and the will", "Where every original paper is kept", "Renewal reminders", "18 countries beyond India", "Official-source guides"],
         "url": "{{ site.url }}",
         "image": "{{ site.url }}/assets/og-image.png",
         "operatingSystem": "iOS, Android",

@@ -6,12 +6,13 @@ faq:
   - q: "What happens to end-of-service gratuity if an employee dies in the UAE?"
     a: "It's owed to the family, but they need the employment contract, salary details and the right paperwork to claim it. Keep the contract and the HR contact where your family can find them."
   - q: "Do non-Muslim expats in the UAE need a UAE Will?"
-    a: "Without a registered Will, local rules can decide how UAE assets pass. Non-Muslims can register a Will through the DIFC Wills Service Centre or the Abu Dhabi courts. Ask a lawyer."
+    a: "Without one, UAE law sets a default split of UAE assets that may not match your wishes. Non-Muslims can register a Will with the DIFC Courts Wills Service or the Abu Dhabi courts. Ask a lawyer."
   - q: "Can an Indian in the UAE become a tax resident of India?"
-    a: "Possibly. Indian citizens with more than ₹15 lakh of Indian income who aren't taxed in any other country can be treated as deemed residents. Ask a CA about your case."
+    a: "Possibly. Indian citizens with more than ₹15 lakh of Indian income who aren't taxed in any other country can be treated as deemed residents. Even then, UAE salary isn't taxed in India unless it comes from an Indian business or profession. Ask a CA about your case."
+related: ["indian-family-in-the-us-documents", "indian-family-in-the-uk-documents", "nri-family-document-checklist"]
 ---
 
-An Indian family in the UAE keeps papers in two places: the UAE ones in Dubai, Abu Dhabi or Sharjah, and the Indian ones with your parents back home. In the Gulf, a lot of a family's security sits in papers only one person understands: the gratuity, the visa, the employer's paperwork. Here's the list.
+An Indian family in the UAE keeps papers in two places. The UAE ones are in Dubai, Abu Dhabi or Sharjah, and the Indian ones are with your parents back home. In the Gulf, the visa, the gratuity and the employer's paperwork often make sense to only one person in the family. Here's the list.
 
 ## The UAE side
 **Identity and status**
@@ -26,7 +27,7 @@ An Indian family in the UAE keeps papers in two places: the UAE ones in Dubai, A
 - Investments and property in the UAE, with title deeds
 
 **Estate**
-- A registered UAE Will, for example through the DIFC Wills Service Centre or the Abu Dhabi courts, and where it's kept
+- A registered UAE Will, for example with the DIFC Courts Wills Service or the Abu Dhabi courts, and where it's kept
 - Guardianship wishes for children, if they live with you in the UAE
 
 ## The Indian side
@@ -46,6 +47,6 @@ An Indian family in the UAE keeps papers in two places: the UAE ones in Dubai, A
 - **Who to call.** The HR manager, the UAE bank's relationship manager, the CA in India.
 
 ## One vault for both
-In [Collator](/countries/), turn on the UAE and its papers appear next to India's: Emirates ID and gratuity among them, beside the NRE account, the flat and who inherits each. Each comes with official guides, such as renewing your Emirates ID. Amounts stay in dirhams and rupees, with one approximate family total, and every document records where its original is kept.
+In [Collator](/countries/), turn on the UAE and its papers appear next to India's: Emirates ID and gratuity among them, beside the NRE account, the flat and who inherits each. Each comes with official guides, such as renewing your Emirates ID. Amounts stay in dirhams and rupees, with one approximate family total, and every document records [where its original is kept](/originals/). Logins sit [on the accounts they open](/passwords/).
 
 It stays on your phone, with no account. For other countries, see the [NRI family document checklist](/blog/nri-family-document-checklist/).

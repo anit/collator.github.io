@@ -5,7 +5,7 @@ module.exports = {
   userjot: {
     feedback: 'https://collator.userjot.com',
     roadmap: 'https://collator.userjot.com/roadmap',
-    changelog: 'https://collator.userjot.com/changelog',
+    changelog: 'https://collator.userjot.com/updates',
   },
   productHunt: {
     href: 'https://www.producthunt.com/products/collator?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-collator',
