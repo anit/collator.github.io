@@ -31,9 +31,10 @@ A family vault for documents, accounts and estate papers, based in San Francisco
 
 ## GoodTrust
 A Will, trust and directives package with a digital vault.
-- **Price:** Estate+ at $149, which it calls "one price", with a year of unlimited updates.
+- **Price:** Estate+ at $149, which it calls "one price", with a year of unlimited updates. After that, it's $39 a year to keep editing or downloading your documents.
+- **Access:** you choose trusted contacts and set each document to open for them now, after your passing or never.
 - **Scope:** its documents are described as "valid in all 50 states".
-- **Best for:** drafting a US Will or trust in one sitting.
+- **Best for:** drafting a US Will or trust in one sitting. [Collator vs GoodTrust](/compare/goodtrust/).
 
 ## The Indian gaps
 None of the three is built around how Indian estates pass on:

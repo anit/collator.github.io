@@ -76,6 +76,35 @@ const list = [
     },
   },
   {
+    slug: 'goodtrust',
+    name: 'GoodTrust',
+    full: 'GoodTrust',
+    altFor: 'for NRI families',
+    checked: '24 December 2026',
+    source: "mygoodtrust.com's home and pricing pages and its help center",
+    hero: 'GoodTrust drafts US Wills and trusts and keeps them, with a digital vault, in your online account.',
+    cards: {
+      data: 'Online, in your GoodTrust account. Trusted contacts you choose see each document now, after your passing or never.',
+      closes: 'Your trusted contacts reach your documents through GoodTrust, so it has to be running.',
+      pay: '$149 for Estate+, with a year of updates. After that, $39 a year to keep editing or downloading your documents.',
+    },
+    rows: {
+      where: 'Online, in your GoodTrust account', handover: 'Trusted contacts, now or after your passing',
+      closes: 'Needs GoodTrust running', price: '$149, then $39 a year', stop: "Can't edit or download documents",
+      will: 'Yes, described as valid in all 50 US states', india: 'Not mentioned',
+    },
+    pick: ['A US Will, trust and directives in one sitting', 'Up to 4 family members on one plan', 'Support 7 days a week'],
+    faq: [
+      { q: 'Does GoodTrust work for Indian families?', a: "GoodTrust describes its Wills, trusts and directives as valid in all 50 US states. Its home page, pricing page and help center don't mention India, Indian nominees or Indian document types. Collator covers India and 18 other countries, including the US, in one vault." },
+      { q: 'Can I use GoodTrust and Collator together?', a: 'Yes. GoodTrust drafts US documents. Collator keeps the whole family list, in India and abroad, with who inherits each asset and where each original is kept.' },
+    ],
+    alt: {
+      summary: 'A US estate planning service: Will, trust and directives, with a digital vault shared with trusted contacts.',
+      best: 'US families drafting a Will or trust online', platforms: 'Web',
+      where: 'Its servers', access: 'Trusted contacts, now or after your passing', price: '$149, then $39 a year',
+    },
+  },
+  {
     slug: 'digilocker',
     name: 'DigiLocker',
     full: 'DigiLocker',
@@ -126,8 +155,11 @@ const rowLabels = [
   ['languages', 'Indian languages', false],
 ];
 
+for (const c of list) c.checked = c.checked || checked;
+const altChecked = [...new Set(list.map((c) => c.checked))].join(' and ');
+
 for (const c of list) {
-  c.checked = checked;
+  c.altChecked = altChecked;
   c.table = rowLabels.filter(([k]) => c.rows[k]).map(([k, label, ours]) => ({ label, collator: collatorRows[k], them: c.rows[k], ours }));
   c.alternatives = [collatorAlt, ...list.filter((o) => o !== c)];
 }
