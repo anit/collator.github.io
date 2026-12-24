@@ -43,7 +43,7 @@ An NRI family keeps two sets of papers. The Indian ones are often still in a dra
 - Health insurance for your parents
 
 **Succession**
-- Your Will covering Indian assets, and where it's kept
+- Your Will covering Indian assets, and where it's kept ([how to make one](/blog/how-to-make-a-will-india/))
 - The nominee on every account and policy, checked one by one ([nominee vs legal heir](/blog/nominee-vs-legal-heir-india/))
 - Legal heirs written down, with their shares
 

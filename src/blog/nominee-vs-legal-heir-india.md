@@ -11,7 +11,7 @@ faq:
     a: "The family usually has to prove who the heirs are, often with a succession certificate from a court."
   - q: "Does a Will override a nomination?"
     a: "For shares, the 2023 ruling says succession law decides, so the nominee holds them for the heirs under the Will or, with no Will, under the law. Ask a lawyer about your own case."
-related: ["nri-family-document-checklist", "leave-passwords-to-family", "best-family-document-apps-india"]
+related: ["legal-heir-certificate-india", "nri-family-document-checklist", "best-family-document-apps-india"]
 ---
 
 *Not legal advice. The facts come from the Supreme Court's judgment of 14 December 2023 and the Finance Ministry's notice on the Banking Laws (Amendment) Act, 2025. Ask a lawyer about your own case.*
@@ -25,7 +25,7 @@ In *Shakti Yezdani v. Jayanand Jayant Salgaonkar* (14 December 2023), the Suprem
 Since 1 November 2025, the Banking Laws (Amendment) Act, 2025 lets you name up to four nominees on a bank deposit, either together with a share each or one after another. Lockers and articles in safe custody can have up to four nominees too, but only one after another. ([Finance Ministry, via PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2181734))
 
 ## Where it goes wrong
-- **No nominee.** The family has to prove who the heirs are, often with a succession certificate from a court.
+- **No nominee.** The family has to prove who the heirs are, with a [legal heir certificate](/blog/legal-heir-certificate-india/) or a [succession certificate](/blog/succession-certificate-vs-legal-heir-certificate/).
 - **A nominee who isn't the heir.** A mother named on her son's account before he married can collect the money, but his wife and children may also be legal heirs. The nomination doesn't take that away, and families fall out over it.
 - **An old nominee.** Nominees set at account opening are rarely updated after a marriage, a birth or a death.
 
@@ -34,7 +34,7 @@ Since 1 November 2025, the Banking Laws (Amendment) Act, 2025 lets you name up t
 2. Next to each, write the nominee as the bank or insurer has it. Net banking and the policy document show it.
 3. Write who should inherit it, as your Will says.
 4. Where the two differ, update the nominee, the Will or both.
-5. Tell your family where the original Will is kept.
+5. Tell your family where the original Will is kept. No Will yet? See [how to make a Will in India](/blog/how-to-make-a-will-india/).
 
 ## Where Collator fits
 [Collator](/nominees/) records the owners and legal heirs on every asset, with each person's share. Add the nominee as a detail on the same account, and the difference is on one screen. The succession view lists assets with no legal heir and property with no deed in the vault, and each document records where its original is kept, including the Will.
