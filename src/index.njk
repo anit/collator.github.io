@@ -20,7 +20,8 @@ headerOverlay: true
       <!-- Text -->
       <div class="py-10 md:pt-0 md:pb-0">
         <a href="/blog/collator-3-1/" class="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full border border-parchment/20 text-parchment text-sm hover:border-marigold transition-colors"><span class="text-marigold font-semibold">New in 3.1</span> Passwords, a new Home and 18 countries &rarr;</a>
-        <h1 class="font-bold tracking-tight text-parchment leading-[1.08] text-[2.75rem] md:text-[3.75rem] mb-16 md:mb-24">One vault.<br>Your entire<br>estate.</h1>
+        <h1 class="font-bold tracking-tight text-parchment leading-[1.08] text-[2.75rem] md:text-[3.75rem] mb-6">One vault.<br>Your entire<br>estate.</h1>
+        <p class="text-parchment/80 text-[1.0625rem] md:text-[1.1875rem] leading-relaxed max-w-md mb-12 md:mb-16"><span class="text-parchment font-semibold">Built to outlive us.</span> No account, no Collator server, so we have nothing of yours to switch off. The app keeps working on your phone.</p>
 
         {% set hideCaption = true %}
         {% include "partials/download-buttons.njk" %}
@@ -138,6 +139,7 @@ headerOverlay: true
 
     {% set faqs = [
       { q: "Where is my data stored?", a: 'On your phone. There\'s no account and no Collator server, so there\'s nothing for us to see, lose or hand over. Backups go only where you send them. Read more on our <a href="/privacy/" class="text-marigold-deep underline-offset-4 hover:underline">privacy page</a>.' },
+      { q: "What happens to my vault if Collator shuts down?", a: "Nothing. Collator is built to outlive us. There's no account and no Collator server, so we have nothing of yours to switch off. The app keeps working on your phone, and any copies you saved stay where you put them." },
       { q: "What happens if I lose my phone?", a: "On iPhone, tap Back up now in Settings and the vault goes to your own iCloud. Google backup on Android keeps your records but not the photos and PDFs. On either, Export vault makes one .zip of everything, to keep in your own drive. Passwords on a new phone open with your recovery key. We can't recover anything ourselves." },
       { q: "Can I get my data out of Collator?", a: "Yes. Export the whole vault as one file whenever you want. Export, restore, viewing and editing always work, whether or not you've bought Collator Lifetime." },
       { q: "What does Collator cost?", a: 'A vault holds 15 records: assets plus current documents. People, places, passwords, files and older versions never count. After that, Collator Lifetime is a one-time purchase in your local currency. There\'s no subscription, and nothing you\'ve added is ever locked. See <a href="/pricing/" class="text-marigold-deep underline-offset-4 hover:underline">pricing</a>.' },
