@@ -50,5 +50,5 @@ layout: layouts/base.njk
 </section>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"description":{{ description | dump | safe }},"datePublished":"{{ page.date.toISOString().slice(0, 10) }}","dateModified":"{{ ((updated or page.date) | isoDate).slice(0, 10) }}","inLanguage":"en","image":"{{ site.url }}{{ ogImage or '/assets/og-image.png' }}","author":{"@type":"Organization","name":"Collator by R41","url":"{{ site.url }}"},"publisher":{"@id":"{{ site.url }}/#org"},"about":{"@id":"{{ site.url }}/#app"},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"description":{{ description | dump | safe }},"datePublished":"{{ page.date.toISOString().slice(0, 10) }}","dateModified":"{{ ((updated or page.date) | isoDate).slice(0, 10) }}","inLanguage":"en","image":"{{ site.url }}{{ ogImage or '/assets/og-image.png' }}","author":{"@type":"Person","@id":"{{ site.url }}/#founder","name":"Anit Rai"},"publisher":{"@id":"{{ site.url }}/#org"},"about":{"@id":"{{ site.url }}/#app"},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"}
 </script>

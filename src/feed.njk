@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
   <link href="{{ site.url }}/blog/"/>
   <id>{{ site.url }}/blog/</id>
   {% set newest = collections.posts | last %}<updated>{{ (newest.data.updated or newest.date) | isoDate }}</updated>
-  <author><name>Collator by R41</name></author>
+  <author><name>Anit Rai</name></author>
   {%- for post in collections.posts | reverse %}
   <entry>
     <title>{{ post.data.title }}</title>

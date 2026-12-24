@@ -42,6 +42,7 @@
         "@id": "{{ site.url }}/#org",
         "name": "R41",
         "url": "{{ site.url }}",
+        "founder": { "@type": "Person", "@id": "{{ site.url }}/#founder", "name": "Anit Rai" },
         "logo": "{{ site.url }}/icon-512.png",
         "sameAs": [{% for s in site.social %}"{{ s.href }}"{% if not loop.last %}, {% endif %}{% endfor %}]
       },
