@@ -4,13 +4,13 @@ eleventyExcludeFromCollections: true
 ---
 # Collator
 
-> Collator (the family vault app by Anit Rai) is a private vault for Indian families in India and abroad. It keeps a family's people, assets with their owners and legal heirs, documents, passwords and the location of every original paper on the user's phone, across India and 18 other countries and 56 currencies. It starts with 15 records, then Collator Lifetime is a one-time purchase. The full text of the site is at {{ site.url | safe }}/llms-full.txt.
+> Collator (the family vault app by Anit Rai) is a private vault for Indian families in India and abroad. It keeps a family's people, assets with their owners and legal heirs, documents, passwords and the location of every original paper on the user's phone, across India and 18 other countries and 56 currencies. It starts with 15 records, then Collator Lifetime is a one-time purchase: {{ prices.by.IN.label | safe }} in India, {{ prices.by.US.label | safe }} in the US and {{ prices.by.AE.label | safe }} in the UAE at launch. There is no subscription. The full text of the site is at {{ site.url | safe }}/llms-full.txt.
 
 {% include "partials/llms-facts.njk" %}
 
 ## Features
 {% for f in features %}- [{{ f.label | safe }}]({{ site.url | safe }}/{{ f.slug | safe }}/): {{ f.description | safe }}
-{% endfor %}- [Pricing]({{ site.url | safe }}/pricing/): 15 records, then Collator Lifetime, a one-time purchase.
+{% endfor %}- [Pricing]({{ site.url | safe }}/pricing/): 15 records, then Collator Lifetime, a one-time purchase of {{ prices.by.IN.label | safe }}, {{ prices.by.US.label | safe }} or {{ prices.by.AE.label | safe }} at launch.
 
 ## Who it's for
 {% for w in site.whoItsFor %}- [{{ w.label | safe }}]({{ site.url | safe }}/who-its-for/{{ w.slug | safe }}/)

@@ -4,6 +4,7 @@ const path = require('path');
 const ICONS_DIR = path.join(__dirname, 'node_modules/lucide-static/icons');
 
 module.exports = function (eleventyConfig) {
+  eleventyConfig.addGlobalData("date", "git Last Modified");
   // Icon shortcode: reads the raw SVG straight from the lucide-static package
   // so every icon comes from a real source, never hand-typed.
   eleventyConfig.addShortcode('icon', function (name, classes) {
